@@ -1,5 +1,88 @@
 [
   {
+    "title": "速成的诱惑：知道与理解之间",
+    "mood": "五块拼图指向同一个方向：人一直在找跳过高墙的路。",
+    "tags": [
+      "AI",
+      "历史",
+      "科学",
+      "工具"
+    ],
+    "essay": "人总想跳过理解直接拿到知识。捷径有太多种形态——魔法符图、自动模仿、局部规则、AI辅助——但它们撞上理解边界的方式各不相同。",
+    "items": [
+      {
+        "quote": "the 'art' is both 'unlawful and futile'",
+        "source": "Artificial Intelligence: Ars Notoria and the Promise of Instant Knowledge",
+        "url": "https://publicdomainreview.org/essay/ars-notoria",
+        "comment": "阿奎那在《神学大全》第二部第二题第96问里点名谴责 Ars notoria——十三世纪一部承诺通过符图、咒文和仪式向学者快速传递全部大学知识的魔法书。他判定它\"非法\"（符号既不被人类理解、也不由上帝发送）且\"无用\"（无法兑现承诺）。但五十六份手稿留存至今，从十三世纪一直抄到文艺复兴以后，证明这种诱惑的生命力远超教会打压。修士 John of Morigny 在十四世纪初被它深深吸引，记述了自己如何从\"某个神职人员\"借到 necromancy 书、复制后又想要更多、最终在奥尔良学校找到 Ars notoria 的过程。"
+      },
+      {
+        "quote": "all the men around the table instantly jump from their seats, point upward, and copy Long's hushing sound",
+        "source": "Men with Queer Nerves: The Jumping Frenchmen of Maine",
+        "url": "https://publicdomainreview.org/essay/the-jumping-frenchmen-of-maine",
+        "comment": "十九世纪缅因州法裔伐木工人被惊吓后的反应让神经系统绕过了理解——看到别人摔就跟着摔，听到嘘声就跟着嘘，甚至会重复听不懂的英语短语。1878年《纽约太阳报》记录了这个现象。J.A.H. 在后续报道中写道：\"一个月里我见过上百个男人扔掉烟斗摔碎，只因为他们听见有人说'扔掉它！'\"——这是理解被完全短路的状态，没有认知，只有反射。"
+      },
+      {
+        "quote": "exactly four minimal network structures that can thwart perfect resilience",
+        "source": "Network Researchers Nail Down Theory of 'Perfect Resilience'",
+        "url": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
+        "comment": "2026年6月，Schmid 和 Bentert 在 STOC 上证明了完美弹性的完整刻画：路由器只靠局部信息（包的目的地、到达链路、相邻链路状态）也能保证数据包不陷入循环，除非网络恰好含有四种禁区图结构之一。研究者 Matthias Bentert 说：\"我本以为要找到50个左右，结果真的只有四个，这让我有点意外。\"但结果并不全是好消息——\"连接越多，可能子图就越多\"，密集网络反而更可能缺乏完美弹性。"
+      },
+      {
+        "quote": "先看目标，再定辅助",
+        "source": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+        "url": "https://sspai.com/post/119669",
+        "comment": "王树义把577份旧资料交给AI，拆出1720张知识卡片，从4171对候选关系中筛出1602条有据可查的连线。AI 把两张相隔多年的旧卡放在一起——一篇说该帮学生移开环境障碍，另一篇说双语插件把核心训练过程绕过去了——撞出一个他从未注意过的矛盾：\"同样是帮学习者省力，为什么前一篇说该多帮一把，后一篇帮得太顺反而退步？\"判断标准八个字：先看目标，再定辅助。AI 做繁重的整理和比对，判断和拍板始终留在人手里。"
+      },
+      {
+        "quote": "circular maps custom-made for the fire towers that once dotted the American wilderness like land-bound lighthouses",
+        "source": "Archie G. Norcross' Maine Forest Fire Maps (1918-22)",
+        "url": "https://publicdomainreview.org/collection/maine-forest-fire-maps",
+        "comment": "Archie Norcross 在1918到1923年间为缅因州每座防火塔手绘圆形全景地图——以塔为圆心，把四周地标画在可旋转的圆盘上。瞭望员用瞄准器（Kerouac 叫它\"firefinder\"）对着烟柱，在地图上就能定位火源坐标。Jack Kerouac 1956年在华盛顿州 Desolation Peak 做防火瞭望员时用的就是这类地图。在卫星和热成像之前，一张手工地图加一双眼睛，就是一个人对视野范围内全部的掌控。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "Wonderful Weather: Floods and Foreboding in 17th-Century Britain",
+        "url": "https://publicdomainreview.org/essay/wonderful-weather"
+      },
+      {
+        "title": "Veronese's Dogs",
+        "url": "https://publicdomainreview.org/essay/veroneses-dogs"
+      },
+      {
+        "title": "Philip Sidney and the Extreme (Dis)graces of the Parenthesis",
+        "url": "https://publicdomainreview.org/essay/philip-sidney-and-the-extreme-disgraces-of-the-parenthesis"
+      },
+      {
+        "title": "The Alchemical Transformations of the Mutus Liber (1677)",
+        "url": "https://publicdomainreview.org/collection/mutus-liber"
+      },
+      {
+        "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
+        "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"
+      },
+      {
+        "title": "Metamorphosis: Transformations in the Early Modern Flap Book",
+        "url": "https://publicdomainreview.org/collection/metamorphosis-early-modern-flap-book"
+      },
+      {
+        "title": "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854",
+        "url": "https://publicdomainreview.org/essay/bickering-buildings"
+      },
+      {
+        "title": "思维导图：要自己「画」，不要「读」别人的",
+        "url": "https://sspai.com/post/119533"
+      },
+      {
+        "title": "What Has He Done to Deserve This?: American Anti-Metric Cartoon from 1917",
+        "url": "https://publicdomainreview.org/collection/anti-metric-cartoon"
+      }
+    ],
+    "date": "2026-11-30",
+    "time": "18:48"
+  },
+  {
     "title": "当系统学会跟你讨价还价",
     "mood": "既兴奋又不安——看到了人类对抗不可理解性的几种姿势",
     "tags": [
