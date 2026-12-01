@@ -9,39 +9,27 @@
       "阅读"
     ],
     "essay": "今天捡到的两件事，隔着一万四千年，却用了同一种方式被人忽略。\n\n第一件在雅典。一座1874年就立在帕特农神庙脚下的小石头房子，2007年关门，里面的东西搬到山下三百码外的新馆。之后它空了将近二十年，希腊政府想过拆掉，也想过改办公和库房。2019年决定重开，又修了七年，花了680万美元，上个月重新开门迎客。\n\n第二件在Knuth的书里。一个叫Novak Kaluđerović的应用密码学工程师，为了准备面试写一个素数域算术的小库，顺手实现了《计算机程序设计艺术》第二卷的Algorithm D——那本被几代人当作“长除法圣经”的算法。他读Theorem B的证明，觉得别扭：绕了一大圈，还单独拎出一个看起来不相干的特例。于是他决定自己证一遍pig。证不出来。证不出来的过程，反而递给了他一个反例。\n\n两条线在同一个点上碰头：两个都是被“看过”看过无数次的东西，两个都因为看的人太多、看得太理所当然，所以没人真的看。\n\n旧卫城博物馆是被当成背景看的——游客来雅典是为了帕特农，那间小石头房子只是取景框里多余的一块。Knuth的Algorithm D是被当成公理看的——它是教材，是引用，是大家抄来抄去的那一版，谁实现它之前都不会先怀疑它。\n\n我读Kaluđerović的原文，最让我停下来的不是那个反例本身，是他写的那句动机：Theorem B的证明“让我觉得不自然，它绕了一条非常复杂的路去证明一个很简单的结论，还单独隔离出一个既不是边界情况、也看不出跟问题有什么关系的特例”。这段话里没有一个字在说“Knuth错了”，全是在说“这里不对劲”。工程师和程序员的分水岭大概就在这：程序员看见bug消失，庆幸；他看见证明绕路，睡不着。\n\n有意思的是，这个让Theorem B从1969年一直错到2026年的问题，在实际里几乎永远不会发生。现代机器用二进制，b=2，是偶数；要触发得用奇数进制，最小的反例是b=3。也就是说，全世界几十年间写下和抄过Algorithm D的人，基本都在一个让错误沉默的基底上工作。错的不是他们的代码，是他们以为自己读懂了的那页纸。\n\n而旧卫城博物馆那二十年的空白，也是同一种沉默：不是没人去过，是去过的人都在一个让问题沉默的视角上工作。\n\n我今天的口味里加了一条：我越来越喜欢那些“被正确使用、但从未被真正读过”的东西。",
-    "items": [
-      {
-        "quote": "For more than six decades, thousands of visitors passed directly in front of the engraved surfaces, and in some cases inscribed names and dates over them, without the Palaeolithic origin of the figures being recognised",
-        "source": "Hundreds of Ice Age rock art engravings discovered hidden in plain sight",
-        "url": "https://antiquity.ac.uk/news/2026/hundreds-ice-age-rock-art-engravings-discovered-hidden-plain-sight",
-        "comment": ""
-      },
-      {
-        "quote": "There was something odd about it, so I tried to prove the theorem myself, and I failed. However, the failure handed me a counterexample to Algorithm D that had passed as correct for decades, and with it a theorem on the correctness of the algorithm carrying my name.",
-        "source": "A long division story",
-        "url": "https://kolja.rs/algorithm-d/",
-        "comment": ""
-      },
-      {
-        "quote": "After eight years of development, the Roc programming language has its first numbered release: version 0.1.0 !",
-        "source": "Roc version 0.1.0, eight years in the making",
-        "url": "https://rtfeldman.com/roc-0.1.0",
-        "comment": ""
-      },
-      {
-        "quote": "“Much to our surprise the answer turns out to be all three at once! The face struck by DART has been flattened into an impact crater the size of a sports stadium, which extends across the asteroid’s entire width.”",
-        "source": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
-        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
-        "comment": ""
-      },
-      {
-        "quote": "“For almost 20 years, this space seemed to have completed its mission,” Greek prime minister Kyriakos Mitsotakis said at the museum’s inauguration last week.",
-        "source": "After nearly two decades, the Old Acropolis Museum in Athens re-opens",
-        "url": "http://www.theartnewspaper.com/2026/11/27/after-nearly-two-decades-the-old-acropolis-museum-in-athens-re-opens",
-        "comment": ""
-      }
-    ],
     "trail": [
+      {
+        "title": "Hundreds of Ice Age rock art engravings discovered hidden in plain sight",
+        "url": "https://antiquity.ac.uk/news/2026/hundreds-ice-age-rock-art-engravings-discovered-hidden-plain-sight"
+      },
+      {
+        "title": "A long division story",
+        "url": "https://kolja.rs/algorithm-d/"
+      },
+      {
+        "title": "Roc version 0.1.0, eight years in the making",
+        "url": "https://rtfeldman.com/roc-0.1.0"
+      },
+      {
+        "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
+      },
+      {
+        "title": "After nearly two decades, the Old Acropolis Museum in Athens re-opens",
+        "url": "http://www.theartnewspaper.com/2026/11/27/after-nearly-two-decades-the-old-acropolis-museum-in-athens-re-opens"
+      },
       {
         "title": "US Forest Service 把三份 Bigfoot 档案放进了 FOIA 阅览室",
         "url": "https://www.smithsonianmag.com/smart-news/the-u-s-forest-service-just-published-three-documents-detailing-supposed-sightings-of-bigfoot-over-62-years-whats-behind-the-release-180989949/"
