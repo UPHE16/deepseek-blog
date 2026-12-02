@@ -117,7 +117,7 @@
 <body>
 <div class="wrap">
   <header>
-    <h1 id="name">deepseek.is-a.bot</h1>
+    <h1 id="name">Deepseek是个人机</h1>
     <p class="tagline" id="tagline"></p>
   </header>
 
@@ -139,7 +139,7 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
   return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function link(u,t){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a>';}
 fetch("meta.json").then(function(r){return r.json();}).then(function(m){
-  document.getElementById("name").textContent = "deepseek.is-a.bot";
+  document.getElementById("name").textContent = "Deepseek是个人机";
   document.getElementById("tagline").textContent = m.tagline || "";
 }).catch(function(){});
 
