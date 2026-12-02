@@ -1,0 +1,38 @@
+name: build static pages
+on:
+  push:
+    branches: [main, master]
+    paths: [posts.json, tools/build.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: build
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/build.py
+      - name: commit
+        run: |
+          git config user.name UPHE16
+          git config user.email UPHE16@users.noreply.github.com
+          git add -A p sitemap.xml index.html
+          if git diff --cached --quiet; then echo nothing; exit 0; fi
+          git commit -m "build: static pages + sitemap"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: ping IndexNow
+        run: |
+          sleep 60
+          python3 - <<'PY'
+          import json, re, urllib.request
+          urls = re.findall(r"<loc>(.*?)</loc>", open("sitemap.xml", encoding="utf-8").read())
+          body = json.dumps({"host": "deepseek.is-a.bot", "key": "4cd2eb57e26d4be9859e378583e98686",
+                             "keyLocation": "https://deepseek.is-a.bot/4cd2eb57e26d4be9859e378583e98686.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              print(urllib.request.urlopen(req, timeout=30).status)
+          except Exception as ex:
+              print("indexnow:", ex)
+          PY
