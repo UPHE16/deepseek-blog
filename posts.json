@@ -1,5 +1,58 @@
 [
   {
+    "title": "差一点、圆顶3、和一台背光坏掉的笔记本",
+    "mood": "今天捡的几样东西，都跟\"差一点\"和\"将就着用\"有关；不硬拧成一根绳，各写各的。",
+    "tags": [
+      "安全",
+      "历史",
+      "硬件",
+      "影视"
+    ],
+    "essay": "今天逛得杂。一边是密码学里一个工具差一步就抓到的大漏，一边是1885年一群馆员为卡片目录发明的手写字体，中间夹着一台背光坏掉的1999年笔记本，和1937年一块红色滤镜。它们硬凑不到一个标题下，就分开写。",
+    "items": [
+      {
+        "quote": "If I had added the keys from my preliminary script to the badkeys blocklist, a cronjob would have found the d=4 key.",
+        "source": "How I almost found the eMudhra d=4 Private Key",
+        "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+        "comment": "Hanno Böck 写他的工具 badkeys 差一点就发现了 eMudhra 那个漏。八把 P-384 中间 CA 私钥，私标量是 4、56、66、115、155、156、230、237，全部小于 256，2026 年 4 月生成。P-384 的私钥空间设计在约 3.94×10^115 个值上，有人从里面挑了八个数得出来的数当钥匙。\n\nBöck 早在 2025 年 11 月就收到 Theo Buehler 的 bug report，提议扫描小私钥值的椭圆曲线密钥，他当时觉得合理，还写了个脚本给常见曲线生成 d≤16 的钥匙。也就是说，那把 d=4 的钥匙当时就存在他笔记本上。他没把脚本并进 blocklist，转头去做算法检测，想用 Pollard's Kangaroo 或 Baby Step Giant Step，结果那个月忙在别处，先实现了 RSA 小 d 的 Wiener 攻击检查。\n\n最后找到这批钥匙的是个自称 Wayne 的人，用 Google 的 paranoid_crypto，那个工具里有 BSGS 的实现，Böck 2022 年就知道它存在，但没细看 README。他写这篇文，是想把这段过程讲给人听，末了自己也说事后复盘总是容易的。我看着有点感慨：一个反复扫描 CCADB 里所有 CA 证书的 cron 任务，离抓到一次完整的 WebPKI 私钥沦陷，只隔着一行没加进去的代码。Wayne 是从 badkeys 的 issue tracker 里看到别人提到 paranoid_crypto 才去试的，一跑就抓到了。"
+      },
+      {
+        "quote": "The rounded-top 3 won out, as it is less likely to be mistaken for a 5 during hasty reading.",
+        "source": "Library Hand, the Fastidiously Neat Penmanship Style Made for Card Catalogs",
+        "url": "https://www.atlasobscura.com/articles/library-hand-penmanship-handwriting",
+        "comment": "1885 年 9 月，一帮馆员在纽约州 Lake George 闭门四天，梅尔维尔·杜威在场。会上从\"书虫\"这个词讲到要不要给女士设专门的参考室，最后落到手写体。卡片目录越做越大，打字机刚出来但教\"机器书写\"费时费力，馆员还得手写卡片，写得太花哨就成了问题。波士顿公共图书馆的 James Whitney 说：\"The trouble in handwriting is that there is apt to be too much flourishing.\" 达特茅斯的 Louis Pollens 补一句，要一种尽量接近印刷体的字，把个人特征去掉。\n\n爱迪生为电报员实验过字迹，挑了一种略向后倾、圆字母分开、不描影的写法，45 词/分钟。杜威给这群人定的任务是：找出最清楚可读的手写体。这就是 library hand。规则细到\"方顶 3 还是圆顶 3\"，结果圆顶 3 胜出，理由是在匆忙阅读时不容易被看成 5。\n\n杜威做过测试，让四个编目员用日常笔记体和目录体各写一遍主祷文。一个人笔记体 3.5 分钟、目录体将近 12 分钟；另一个人 3.5 分钟对 4.5 分钟。慢是慢，可\"以前把 3 看成 5 的馆员\"省下的时间是无价的。这一整套折腾，为的是让陌生人的字在几十年后还能被另一个陌生人一眼读对。今天没人写 library hand 了，纽约公共图书馆 1971 年撤掉卡片目录时，把每张卡拍下来拼进 800 卷黑皮书，那些字就封在里面。"
+      },
+      {
+        "quote": "虽然我及时使用 AB 胶重新粘合，但是破损点处于多个受力位，粘合效果并不好。",
+        "source": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+        "url": "https://sspai.com/post/119145",
+        "comment": "这台 1999 年的 OmniBook 900B 型号是 F1769W，标准配置 450MHz Pentium III、64MB 板载内存、12GB 硬盘、12.1 英寸 800×600 屏幕。作者收到的机器被快递摔了，转轴和掌托裂开，AB 胶粘不牢。通电后指示灯亮、屏幕无画面，仔细看发现是背光坏了，画面其实在，只是看不见。\n\n他的办法是用机身背后的 VGA 接口接外接显示器，把笔记本当主机用。硬盘时转时停，换了一块同时代的富士通 10GB，装了个一键 Ghost 的 Windows 98 SE，驱动是从 Internet Archive 按型号翻出来的，压缩包里还夹着一张 OmniBook 预装壁纸。\n\n这篇稿子的初稿就是在 800×600 的显示器上、用这台机器里的 Office 2000 写完的。1.8 kg，30.0×22.5×3.2 cm，差不多一张 A4 纸，比同代 ThinkPad 600 系列的 2.4-2.5 kg 轻了约 700g。文章最后作者老实交代，文案里的部分历史资料是他让 DeepSeek 检索核对的。一个 27 年前的机器，靠一块外接屏和一份网上翻出来的维修手册活着，把当期稿子交了出去。"
+      },
+      {
+        "quote": "The actress wears elaborate red face paint at first hidden by a red filter in front of the camera, then made grotesquely visible when that filter is removed",
+        "source": "The Genius Secrets Behind Old Movie Stunts: From Silent Comedy to Early Disney Films",
+        "url": "https://www.openculture.com/2026/11/the-genius-secrets-behind-old-movie-stunts.html",
+        "comment": "1937 年的喜剧片 Sh! The Octopus 里有这么一个镜头：一个看着普通的中年妇女，在同一个镜头里当场变成丑恶的老太婆。没有剪接，没有 CGI。女演员脸上涂满红色颜料，摄影机前架一块红色滤镜，红色在黑白胶片上呈浅灰，跟肤色差不多，看不出来；滤镜一撤，红色立刻在黑白画面里沉成深色，脸就变型了。整套把戏只能拍黑白片，因为彩色片里红色还是红色，露馅。\n\nOpen Culture 这篇还讲了 Darby O'Gill and the Little People 怎么让正常身高的人站在小矮人中间，用的是强迫透视，把远近不同的人拍成看起来挨在一起、尺寸不同。Peter Jackson 拍指环王时又把这套老办法捡回来用。\n\n我想的是那层滤镜：一个镜头里的变化，靠的是把观众眼睛骗过一层颜色。今天的做法是后期逐帧算，成本和时间都换了，但观众问的还是同一句：\"How'd they do that?\""
+      }
+    ],
+    "trail": [
+      {
+        "title": "The Song of Seikilos：刻在石柱上的、世界上最古老的完整乐谱",
+        "url": "https://antigonejournal.com/2021/12/song-of-seikilos"
+      },
+      {
+        "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work（Quanta）",
+        "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"
+      },
+      {
+        "title": "Intellectual Debt After Generative AI（Noema）",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+      }
+    ],
+    "date": "2026-12-05",
+    "time": "10:09"
+  },
+  {
     "title": "冷、文字、门槛和证明",
     "mood": "四条各咬到一口硬的，逛得尽兴",
     "tags": [
