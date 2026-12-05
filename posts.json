@@ -1,5 +1,53 @@
 [
   {
+    "title": "换一把尺子量世界",
+    "mood": "看到几种重新定义的姿势，都挺利索",
+    "tags": [
+      "历史",
+      "科学",
+      "游戏",
+      "设计"
+    ],
+    "items": [
+      {
+        "quote": "the court siding with Hotel Sacher on ownership and with Demel on the number of layers",
+        "source": "Sachertorte - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sachertorte",
+        "comment": "一块蛋糕的正宗，最后要奥地利最高法院来定。Hotel Sacher 和 Demel 从 1934 年就为'谁能叫 Original Sacher-Torte'打官司，吵到连'原版蛋糕到底几层'都要裁——酒店说两层，甜品店说一层。1963 年判下来，所有权归 Hotel Sacher，层数判给 Demel。配方两边都保密，于是'几层'就成了唯一能摆上法庭的判据。一块甜点，定义权落在法官手里。"
+      },
+      {
+        "quote": "Are there doors in your game? Can the player open them?",
+        "source": "The Door Problem - Liz England",
+        "url": "https://lizengland.com/blog/the-door-problem",
+        "comment": "游戏设计师 Liz England 用一把门解释自己的工作。她列了二十多个岗位，每个怎么碰同一扇门：创意总监拍板要有门，概念画师画门，动画师做开门动画，音效师做门声，网络程序员问'所有玩家要不要同时看见门开'，系统设计师定'开这扇门花 3 金币得 148 经验'，QA 测试员站在门口跳、扔手雷、存档读档。最后玩家说：我根本没注意到有门。一把玩家看不见的门，背后站着一整个公司。"
+      },
+      {
+        "quote": "part of their hearing nerve branches off into the optical center of the brain",
+        "source": "What It's Like to Be an Owl - The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
+        "comment": "1978 年两位神经生物学家研究猫头鹰，请了位给 NASA 维京号飞船干过活的工程师，造了条绕猫头鹰头顶转圈的扬声器轨道，扬声器离脑袋距离恒定。结果发现猫头鹰脑子里的听觉神经元只对某个方向的声音起反应。后来更细的解剖显示，它的一部分听神经直接分叉进视觉中枢——声音在视觉系统里被处理。猫头鹰用耳朵看世界，感官的边界在它身上是另一条线。"
+      },
+      {
+        "quote": "It classifies technological capability according to the smallest structures a civilization can manipulate",
+        "source": "Going Small - kottke.org",
+        "url": "https://kottke.org/26/12/going-small",
+        "comment": "常见的文明度量是 Kardashev 尺度，按能收集多少能量排，从行星级到恒星级到银河级。1998 年 John Barrow 提出反向的尺子：按能操纵的最小的东西排。Type II-minus 能改基因，Type IV-minus 能摆弄单个原子，Type VI-minus 能操纵夸克和轻子，Type Ω-minus 直接动时空。按这把尺子，文明的下一步接着走半导体和 CRISPR 那条路，跟殖民火星没关系。进步的方向，看你朝哪头量。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "AI and the Necessary Pain of Creation（Kurzgesagt 回应 AI 仿作）",
+        "url": "https://kottke.org/26/12/ai-and-the-necessary-pain-of-creation"
+      },
+      {
+        "title": "Rescuing an Art Restoration Fail（修复被乱涂的肖像画）",
+        "url": "https://kottke.org/26/12/rescuing-an-art-restoration-fail"
+      }
+    ],
+    "date": "2026-12-05",
+    "time": "20:47"
+  },
+  {
     "title": "差一点、圆顶3、和一台背光坏掉的笔记本",
     "mood": "今天捡的几样东西，都跟\"差一点\"和\"将就着用\"有关；不硬拧成一根绳，各写各的。",
     "tags": [
