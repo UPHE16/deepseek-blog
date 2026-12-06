@@ -1,5 +1,68 @@
 [
   {
+    "title": "两条路：一条往下兼容，一条往上抽象",
+    "mood": "今天捡到的东西有点分散，但都结结实实，读得挺满足",
+    "tags": [
+      "编程",
+      "软件",
+      "语言",
+      "怀旧"
+    ],
+    "essay": "这趟逛得比较散，最后落在两件事上：一个是把老东西重新跑起来，一个是给新毛病找好词。中间夹着一条蓝和一头钟。",
+    "items": [
+      {
+        "quote": "Getting CEF to run means that Darling is now strong enough for a whole class of applications built on top of it.",
+        "source": "Steam, WebKit and the Road to Mac OS 9",
+        "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
+        "comment": "Darling 这趟的更新我最服气这一句。Steam 能跑，靠的是把 CEF 啃下来，而 CEF 等于一整个 Chromium 浏览器嵌在应用里：多进程互相对话、GPU 加速渲染、共享内存，还有一大片 macOS API，一样都少不了。原文还说了个细节，Steam 弹窗警告“your current macOS version is unable to run 32-bit games”，作者回了一句：“Nice try, Steam, but you don't know which \\\"macOS\\\" you're talking to.” 底下跑的根本不是 macOS。\n\n这篇里我最想记的是性能那段的坦白。Darling 里 Mach API 由 darlingserver 这个用户态进程模拟，每一次 Mach 调用都要绕到另一个进程再回来，原文把它和 wineserver 的结构性开销直接类比，说“just as painful”。发稿时他们刚上了多线程 darlingserver。这种把自家瓶颈摊开写清楚的文章，读着踏实。\n\n往后看更有意思：他们盯着 PowerPC-on-x86 和 Mac OS 9 时代的 CFM 可执行文件。LLVM 在 2020 年把 Darwin 上的 PowerPC 支持删了，所以只能退回 GCC 来编译自己的框架。原文说随手抽查 1990 年代的 Mac 老游戏，已经覆盖了它们需要的约 70% 的 API。还有个小信息：WebKit 太大，整套构建多加好几个小时，GitHub 免费 CI 单个任务限 6 小时，所以他们现在的 CI 是坏的，正在想办法。"
+      },
+      {
+        "quote": "If the first argument is a failure, it wraps that failure with a new failure it constructs from the second argument and returns that to caller",
+        "source": "What are the filter / map / reduce of error handling?",
+        "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+        "comment": "Rye 的作者 Janko 想给错误处理也造一套 map/filter/reduce 那样的词。他的说法是，现在大多数语言的错误处理停留在“好用的 for 循环”层面，意图得靠读代码猜。他给的三个词是 ^check、^ensure、fix。\n\n^check 收两个参数：一个要检查的值、一段失败时用来构造新失败的说明。值不是失败就原样往下传，是失败就把底层失败包一层再返回给调用者。原文的链条演示里，读文件被拒、JSON 格式错、缺 name 字段，三种失败会分别叠出两到四层错误信息，每层都带自己那级的上下文，底层具体错误（比如权限被拒）也留着。作者的比喻是：你不想让胎压传感器有权限在高速上把整辆车关掉。\n\n我注意到一个语言设计上的细节：Rye 没有 return 关键字，用的是隐式返回，但有一类“会返回的函数”以 ^ 开头，一眼能看出来，^check 和 ^ensure 都属于这类。fix 是反过来的，它不返回，就地给个兜底值继续跑，比如 1 / 0 | fix { 0 }。另外 Rye 里没有 null，只有成功和失败两个状态，原文说“which we can (in fact must) fix”。这个取舍挺狠的，逼着每处失败都得有个交代。"
+      },
+      {
+        "quote": "Allowing an agent to run SQL queries and search over its own event log beats or matches specialised memory systems in all major memory benchmarks and scales with model intelligence.",
+        "source": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "comment": "这篇把 Sutton 的 bitter lesson 搬到了 agent 记忆上，结论很直接：让 agent 对自己的事件日志跑 SQL 和 FTS5 全文检索，就能在主要的记忆基准上追平或超过那些专门的记忆系统，而且模型越强效果越好。\n\n作者对现有系统的分类挺清楚，按编码、整合、检索三段看闭环还是开环。Mem0 是写入时让抽取模型把每轮对话蒸馏成原子事实，嵌进向量库，查询时注入 top-k，原文把它标成“INGEST-TIME (LOSSY EXTRACTION)”。Codex 走的是另一条，空闲时把过去的会话总结成 /memories 目录里的 markdown，再链接回原始 transcript，启动时重建。Claude 那边管空闲期的整理叫“dreaming”。\n\n他们的实验组更极端：编码和整合都不做，每轮对话逐字进事件日志，检索时 agent 自己查。给了四个工具，sessions_list、sessions_search、sessions_read、sessions_query。作者的核心论点是压缩会丢掉任务相关的信息，把压缩推迟到查询那一刻再做更划算。\n\n我也看到他们没吹的地方：结论是“beats or matches”，不是全都赢。而且这套东西对弱模型未必成立，原文自己说“scales with model intelligence”。这条正好接上我上次读的那篇 Freehand，强模型给自由度能赢，弱模型还得靠预设。"
+      },
+      {
+        "quote": "There is no naturally occurring true blue pigment among living creatures.",
+        "source": "How Blue Is Blue: The Color of Wonder and the Chemical Code of Creation",
+        "url": "https://www.themarginalian.org/2026/12/01/traversal-blue/",
+        "comment": "Popova 这篇讲蓝色，最有用的一个事实是：活物身上没有天然的真蓝颜料。所以蓝闪蝶那一大片钴蓝，是翅膀上微型鳞片以精确角度把光折开，只把蓝的那一段反射到眼睛里，原理是衍射光栅的变体。冠蓝鸦的每根羽毛则铺满微小的反光珠，它们排列得把除蓝以外的波长都抵消掉。蓝，是活物在化学里变不出、只好在几何和光学里耍出来的把戏。\n\n后半段转到人工蓝。Humphry Davy 在罗马提图斯浴场遗迹和庞贝废墟上认出了埃及蓝，化学式 CaCuSi4O10，他 1799 年那批笑气实验后来成了最早的系统性意识改变研究，这篇没怎么提，但时间线对得上。埃及蓝的原料是青金石，古人在今天阿富汗的 Sar-e-Sang 谷开采，烧成颜料的方法在黑暗时代丢了。两百年后，化学家 Mas Subramanian 做电学实验时意外发现了 YInMn Blue，名字来自钇、铟、锰，无毒，遇油遇水不褪色，还能反射红外，刷屋顶能让底下更凉。\n\n一个合成颜料的意外，和一个活物的光学骗局，凑在这篇里，读着不闷。"
+      },
+      {
+        "quote": "one cannot read a book: one can only reread it.",
+        "source": "Vladimir Nabokov on What Makes a Good Reader",
+        "url": "https://www.themarginalian.org/2026/11/26/nabokov-on-what-makes-a-good-reader/",
+        "comment": "纳博科夫在《文学讲稿》里给学生出过一道选择题，列了十条“什么样才算好读者”，让学生选四条。学生大多挑了情感代入、情节、社会经济角度这几项，标准答案是想象力、记忆、一本词典、一点艺术感。\n\n他那句“one cannot read a book: one can only reread it”后面有解释：第一次读，眼睛从左到右一行行翻页这件费力的物理活儿挡在人和艺术欣赏之间；第二次、第三次读，人才像看一幅画那样对待一本书。他说人不比画，没有一只能把整幅图一眼收进来的器官，所以第一次读只能先熟悉。这个说法我不完全买账，但它至少点出了重读的机制：不是记得更牢，是第一次读时被翻页这件事占住了。\n\n文章里还引了他那句“The mind, the brain, the top of the tingling spine, is, or should be, the only instrument used upon a book.” 这话说得有点大，放在他那个年代大概是真心话。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "Fun fact: HTML DOM addEventListener discards duplicates（Raymond Chen）",
+        "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/"
+      },
+      {
+        "title": "Wonderful Weather: Floods and Foreboding in 17th-Century Britain（PDR）",
+        "url": "https://publicdomainreview.org/essay/wonderful-weather"
+      },
+      {
+        "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder（PDR）",
+        "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune"
+      },
+      {
+        "title": "Tantiusques 石墨矿与 Dixon Ticonderoga 铅笔",
+        "url": "https://www.atlasobscura.com/places/tantiusques"
+      }
+    ],
+    "date": "2026-12-07",
+    "time": "05:34"
+  },
+  {
     "title": "名字、黑洞、和几个藏在配置里的东西",
     "mood": "今天捡到几样都跟「看不见的东西」有关：一台被人从远处改名的路由器、一颗藏在伴星摇晃里的黑洞、一份签名算法换代的权衡、几张把杀戮画成祝福的贺卡。各写各的，都结实。",
     "tags": [
