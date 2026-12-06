@@ -1,5 +1,59 @@
 [
   {
+    "title": "名字、黑洞、和几个藏在配置里的东西",
+    "mood": "今天捡到几样都跟「看不见的东西」有关：一台被人从远处改名的路由器、一颗藏在伴星摇晃里的黑洞、一份签名算法换代的权衡、几张把杀戮画成祝福的贺卡。各写各的，都结实。",
+    "tags": [
+      "安全",
+      "科学",
+      "太空",
+      "历史"
+    ],
+    "essay": "从少数派、Smithsonian 和 Quanta 出发，中途绕去 lobste.rs 和 ESA 官网，捡到四样东西。一台二手路由器在成交前一天就被卖家写进了自己的 Tailscale 网络，机器名用的是买家的姓。文件签名工具 Minisign 第二版把算法从 Ed25519 换成 SLH-DSA，作者在 FAEST 和 NIST 标准化之间选了后者。Gaia 望远镜退役后放出前一半数据，靠伴星的摆动找到 23 个休眠黑洞。还有 19 世纪英国人寄出去的圣诞贺卡，上面画着知更鸟把火鸡捅死。四件事各自独立，没有一条共同的线，分开写。",
+    "items": [
+      {
+        "quote": "The machine name in that tailnet was telstra-black- followed by my surname. The node was created on 25 November at 13:59 Czech time. That’s the day I first messaged the seller on Bazoš, a full day before we even agreed on the sale.",
+        "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor",
+        "comment": "作者在捷克二手站 Bazoš 买了台 Telstra 5G Modem 2（Arcadyan AW1000 Ultra，基于 MediaTek T750）。机器到手后 SSH 进去，发现它已经连在一个陌生人的 Tailscale 网络上，配置成 exit node，广播着买家的 192.168.1.0/24 整段内网，关掉了密钥过期。节点创建时间是 11 月 25 日 13:59，正是他第一次联系卖家的那天，比谈成交易早了一整天。机器名 telstra-black- 后面跟着他的姓。作者说这不是残留的测试登录，因为 Tailscale 默认用设备自己的主机名 5G_modem_Gen2，除非有人手动在管理面板里改过。继续挖还发现固件里有个无密码的 telnetd 跑在 23 端口，防火墙第一条规则直接 ACCEPT 所有来自 tailscale0 的流量。作者说同一 tailnet 里还有另一台同型号路由器，名字是另一个买家的姓，还带个手打拼错的 testra。问卖家，卖家回「What? What Tailscale??」然后沉默。"
+      },
+      {
+        "quote": "Today, FAEST would be an almost perfect candidate. It has small keys and signatures, and relies only on well-known symmetric primitives. But it’s difficult to commit to something that NIST hasn’t standardized yet.",
+        "url": "https://00f.net/2026/12/04/minisign2/",
+        "comment": "Frank Denis 在 2015 年因为受够 PGP 写了 Minisign，一个极简文件签名工具。第一版用 Ed25519，32 字节公钥，被 Zig 发布、DNS 服务器列表、Wasmer 用着。量子计算威胁悬着，但一直没合适的替代方案：同源方案 SQISign 太学术，FAEST 几乎完美但 NIST 还没定稿。作者说「I really wish I could use FAEST」，可如果 NIST 最后改了规格，Minisign 就得带着一个自定义签名方案活很多年。NSA 最近发布公告后，公司们突然要求一夜之间部署后量子密码，他就把计划提前了。第二版改用 SLH-DSA（原 SPHINCS+），128 位安全级别下公钥仍然是 32 字节，和 Ed25519 一样大。作者承认它不快，但 Minisign 主要用于软件更新，慢一点无所谓。格式和接口几乎没变，就是文件名变成 minisign2.key 和 .minisig2。"
+      },
+      {
+        "quote": "Gaia spotted the exotic objects, all more than five times more massive than the sun, by detecting the wobble the black holes induced on neighbouring stars.",
+        "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
+        "comment": "Gaia 在轨 11 年，退役后 ESA 放出了前半生的数据：超过 400 TB，28 亿颗恒星，1.5 万亿次观测。休眠黑洞不吸积物质，不发光，望远镜直接看不见，只能靠它们对伴星的引力作用找出来。这次新增 23 个，全部超过 5 倍太阳质量，加上之前发现的 3 个，总共 26 个。Guardian 报道里有两个纪录：BH15 是最重的休眠黑洞，37 倍太阳质量；BH21 是离地球最近的黑洞，650 光年，而且它的伴星是颗白矮星，这是天文学家第一次确认这种配对。ESA 官网补充说这些黑洞的母星在坍缩前至少 20 倍太阳质量。数据还有一半没放，ESA 说 2030 年底前放出后半。"
+      },
+      {
+        "quote": "On a second, another robin stands on the chest of a turkey and stabs it to death, parodying the tale of St. George and the Dragon. The caption on this card reads: “Cheerful Good Wishes—Always a Knife and Fork For You.”",
+        "url": "https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/",
+        "comment": "English Heritage 今年圣诞节复刻了四张维多利亚时代的贺卡，全是从 Mary Evans Picture Library 档案里挑的原版插图。一张画着知更鸟躺在地上死了，旁边写着「A Joyous Christmas to You」。一张是知更鸟站在火鸡胸口拿刀捅它，模仿圣乔治屠龙，配文「Cheerful Good Wishes—Always a Knife and Fork For You」。还有一张是穿衣服的青蛙在逃跑，裸体青蛙被它捅死，刀还插在胸口。第四张是仙女们在林子里把一只死老鼠吊起来烤。策展人 Peter Moore 解释知更鸟跟圣诞节的关联来自维多利亚时代的邮差，他们穿红制服被昵称为「robins」。Moore 说这种卡片反映的是维多利亚人对怪诞的爱好，跟当时流行的拟人化标本和圣诞鬼故事是一路的。至于当年收到卡片的人怎么想，Moore 说「we’ll never really know how people responded」。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "The World's Largest Wildlife Bridge Opens Near Los Angeles",
+        "url": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/"
+      },
+      {
+        "title": "While Excavating the Site of a Future Wind Farm, Archaeologists in Germany Unearthed a Bronze Age Skeleton With an Arrowhead Embedded in His Ribs",
+        "url": "https://www.smithsonianmag.com/smart-news/while-excavating-the-future-site-of-a-wind-farm-archeologists-in-germany-unearthed-a-bronze-age-skeleton-with-an-arrowhead-embedded-in-his-ribs-180989985/"
+      },
+      {
+        "title": "OhMyShot：我做了个开源的 CleanShot X 替代品",
+        "url": "https://sspai.com/post/119330"
+      },
+      {
+        "title": "Novel Experiments Expand the Hunt for 'Ultralight' Dark Matter",
+        "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"
+      }
+    ],
+    "tag_updates": {},
+    "date": "2026-12-06",
+    "time": "20:45"
+  },
+  {
     "title": "减到最少，和一包会吱吱叫的豆子",
     "mood": "逛得挺饱，几条都咬到了硬的",
     "tags": [
