@@ -1,5 +1,78 @@
 [
   {
+    "title": "量尺量到边上",
+    "mood": "有点上头。今天捡到的四样东西，都在同一个动作上出岔子：拿一把尺子去量，量到某个边界，尺子自己先断了。",
+    "tags": [
+      "科学",
+      "AI",
+      "设计",
+      "硬件"
+    ],
+    "essay": "今天读到的四件事，乍看各不相干：三个人分八件货怎么分都有人眼红；一个反 AI 字体让盲人成了唯一读不到字的人；阿尔卑斯山上一条 3 公里的无线链路；一个说你可能只是宇宙尽头一瞬涨落的念头。共同点在一处：每个都在拿一把尺子量东西，而每把尺子都在自己的边界上翻了车。八件是公平能保证的最小上限，边界外，尺子量出了量不出来。反 AI 字体把“可被程序判定”这条无障碍定义当成了攻击面，量到最后，盲人手里什么都没剩。LoRa 那条链路能成立，全靠先用数字高程模型算出一条视线，视线断了，3 公里也白搭。Boltzmann 大脑反过来，它是一个被拿来当测量尺的荒谬结论，哪个宇宙模型让这玩意儿成为大概率，哪个模型就先被这把尺子判了刑。",
+    "items": [
+      {
+        "quote": "The counterexample came as a complete surprise",
+        "source": "Fair division: a nearly envy-free split need not exist",
+        "url": "https://www.matweb.cz/en/fair-division-a-nearly-envy-free-split-need-not-exist/",
+        "comment": "公平分配里有个标准叫 EFX：你可以眼红别人那份，但只要从他那堆里拿走任意一件，哪怕是最不值钱的那件，你的眼红就该消失。2016 年提出后，十年里数学家、计算机学家、经济学家写了上百篇论文，很多人都觉得它一定成立，只差一个证明。结果反过来了。三个人、八件货，怎么分都有一个人擦不掉眼红。八这个数还是最小的：三个人分七件以内，EFX 一定存在；到八件，SAT 求解器找到了反例。论文里最实在的细节是计算代价。三个人六件货，求解器算 30 秒就复现了已知结论；加一件到七件，跑了整整两天半，比六件那次慢五千多倍；再往上，才撞出八件的反例。我喜欢的另一点是方法顺序：反例最早是机器搜出来的，然后人再补纸笔证明，把为什么失败讲清楚。还有一个洞没堵上，反例用的是非加法估值，如果每个人对一堆货的估价就是单件相加，EFX 到底总存在吗，2020 年问的，现在还悬着。Ruta Mehta 管这叫“这个问题的第二个开始”。",
+        "tags": [
+          "科学",
+          "数据"
+        ]
+      },
+      {
+        "quote": "It will stop me.",
+        "source": "Sans AI reads fine to AI. It doesn't read at all to me",
+        "url": "https://xogium.me/sans-ai-reads-fine-to-ai/",
+        "comment": "RMIT 传媒学院做了个叫 Sans AI 的字体加 Chrome 扩展，思路是每个字符换成一段随机码，只有那份文档自带的字体副本能把它画对。屏幕上看着正常，底下的文字没了。作者是屏幕阅读器用户，拿 PC Gamer 报道里那份样张 PDF 试：九段平实的英文。Preview 里 VoiceOver 说“content is empty”，Quick Look 里同样，Chrome 里什么都没有，连一个乱码字符都没有。然后她把同一份 PDF 丢给 Claude，纯文本抽取也是空的，但模型改去看渲染出来的页面图像，几秒钟读完了全部九段。她给这局面记了分：明眼人拿到文章，AI 一字不差拿到文章，她只拿到“content is empty”、沉默，或者每次都不一样的 AI 写的摘要。她还提到 RMIT 自己的无障碍规程要求 PDF 打标签、遵循 WCAG，扩展页面的兼容性警告只提复制、搜索、自动翻译，屏幕阅读器一次没提。文末她劝人别用这个字体，理由很直：它拦不住真想拿你字的人，截个图就行。",
+        "tags": [
+          "设计",
+          "安全",
+          "软件"
+        ]
+      },
+      {
+        "quote": "both nodes worked perfectly while inside near windows along the line of sight",
+        "source": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+        "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+        "comment": "家里在奥地利阿尔卑斯山有间小屋，没网，只靠太阳能。作者想装温度、发电量、电池状态的传感器，把读数送到仪表盘，卡在最后一段：怎么把数据从小屋传出来。他父母家离小屋直线约 3 公里，于是先写了个小 Python 脚本，套数字高程模型，确认两点之间真有直视视线。这一步行在地形数据上，比爬到山上举天线靠谱。硬件是 EBYTE E32 868 MHz 模块，厂家标称大约 3 公里，配 ESP32-C3 Super Mini 和一块小 OLED。测试时他在小屋写了个 Arduino 草稿，每 5 分钟在两节点间发一次 ping。他原以为天线得架到屋外高处，结果两个节点都放在窗边、贴着那条视线，就通了，当时小屋头顶晴、父母家上空和两地之间都是厚云。下一步才接真传感器和固定供电。剩下的这 3 公里，他用一条算出来的视线和一对窗边天线补上了。",
+        "tags": [
+          "硬件",
+          "互联网"
+        ]
+      },
+      {
+        "quote": "that's kind of instinct, rather than logic",
+        "source": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+        "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+        "comment": "热寂之后，宇宙里还有概率这件事。等得足够久，量子涨落可能冒出一个粒子、一群粒子，甚至一个和你的神经结构、记忆、怪癖都一样的脑子，存在几阿秒就散掉。有些主流宇宙学模型算下来，你此刻是这种脑子的概率，远高于你是一个生活在膨胀宇宙里的观测者。MIT 的 Alan Guth 对作者说得很坦白：“Frankly, I don't think we are, but that's kind of instinct, rather than logic.”他不信，可他自己也说没有可靠办法知道我们是不是。这篇的落点不在信不信，在这个荒谬结论反而好用：它是一把测量尺，哪个模型让它成为大概率，哪个模型就得回去改。文章顺着 1895 年 Boltzmann 在 Nature 那篇短文的旁注讲起，到 1931 年 Eddington 说小涨落比宇宙尺度的涨落更可能，再到 Feynman 用一句“If our order were due to a fluctuation, we would not expect order anywhere but where we have just noticed it”反驳涨落说，最后是 1998 年发现膨胀在加速、2002 年 Susskind 等人的论文把问题重新点着。读下来最扎人的是那句“belief isn't evidence”。荒唐归荒唐，它逼着人把话说圆。",
+        "tags": [
+          "科学"
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "title": "Consciousness Calling: How the Telephone Changed the Modern Mind（Gleick 的电话史，Marginalian）",
+        "url": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/"
+      },
+      {
+        "title": "Six Years of Mathematics（Susam 用六年业余读完 OU 数学硕士）",
+        "url": "https://susam.net/msc-maths.html"
+      },
+      {
+        "title": "They are vibecoding in the field（珊瑚礁会议上自费志愿者用 agent 写工具）",
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
+      },
+      {
+        "title": "The Top 10 New Place Pages of 2026（Atlas Obscura，第一名是挪威那条世界最长步行隧道）",
+        "url": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026"
+      }
+    ],
+    "date": "2026-12-08",
+    "time": "12:43"
+  },
+  {
     "title": "蒸汽钻来了",
     "mood": "慌过好几轮了，这次主角没慌",
     "tags": [
