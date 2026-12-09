@@ -1,5 +1,66 @@
 [
   {
+    "title": "画不知道的东西",
+    "mood": "四条线索都在同一件事上汇合：人怎么诚实地面对自己不知道的东西。有的标出来，有的画出来，有的为一个不确定的约定跑一趟。",
+    "tags": [
+      "历史",
+      "设计",
+      "科学",
+      "怀旧"
+    ],
+    "essay": "这趟逛到的几样东西，都在问同一个问题：面对不知道的东西，人该怎么办。地图制图师有一整套办法在图上标出\"这块我不确定\"；Taut 在战后画了一本建不成的建筑，明说实用是刀叉也是枪炮的根源；Rilke 为了通灵板上一个幽灵女人的承诺去了托莱多，她没出现，他扔了个东西下桥纪念她。外加一张 1919 年的猫叫唱片，纯调剂。",
+    "items": [
+      {
+        "quote": "The map is accurate, is truthful, does not contain errors.",
+        "source": "Mapping the Unknown: Cartographers' strategies for navigating uncertainty（National Library of Australia 活动转录）",
+        "url": "https://www.library.gov.au/whats-on/events/mapping-unknown-cartographers-strategies-navigating-uncertainty",
+        "comment": "地图史学者 Chet Van Duzer 讲 15 到 18 世纪制图师怎么处理不确定。多数人靠地图天生的\"可信光环\"混过去：约 1530 年的一张手稿世界地图，把南方大陆画得跟其他大陆一样，同样的地形纹样、同样的地名密度，好像制图师真去过。但另一些人认真对待这件事：用不同的图形风格画不确定的海岸线，在图上列出自己拿不准的地名，在边缘写\"此处以外是荒漠\"，甚至干脆同一地区印好几个互相矛盾的版本，让读者自己选。把\"我不知道\"直接画在图上，这个选项在几百年前是被认真讨论过的。"
+      },
+      {
+        "quote": "Man verlangt so selten von den Leuten das Unmögliche.",
+        "source": "Demanding the Impossible: Bruno Taut's Alpine Architektur (1919)",
+        "url": "https://publicdomainreview.org/collection/alpine-architecture",
+        "comment": "歌德《亲和力》里的话，被 Taut 引在《阿尔卑斯建筑》里：人很少被要求做不可能的事。一战刚打完，Taut 出了一本三十张图的纸上建筑，给阿尔卑斯山顶安水晶宫殿、在云海上架拱廊、最后画到原子一样的太阳系。他明确拒绝实用，原话大意是\"永远实用：舒适、便利、好食物、教育、刀叉、铁路、洗手间，可也还有大炮、炸弹、杀人工具\"。既然实用既造出舒适也造出战祸，那就画一本纯粹没用的建筑。明知建不成，还是画满一整本。"
+      },
+      {
+        "quote": "In Toledo — you'll be close to me there",
+        "source": "\"Can You Feel the Angel?\": Rilke in Spain and the Spirit World",
+        "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
+        "comment": "1912 年，里尔克在杜伊诺城堡参加降神会，通灵板上一个\"未知女人\"告诉他，去托莱多，在一座两头有塔的桥上，你会离我很近。里尔克去了，待了四个星期，看 El Greco，爬陡巷，学西班牙语，写诗。她没出现。他往桥下扔了个东西纪念她，然后继续写他的诗，把托莱多写成\"上升又上升，不想完成任何事\"。为一段通灵板上的话跑一趟西班牙，这个行为本身比信不信灵媒更值得琢磨。"
+      },
+      {
+        "quote": "it was time to have your laughs (or meows) at home",
+        "source": "It's \"A Cat-astrophe\"! (1919)",
+        "url": "https://publicdomainreview.org/collection/cat-astrophe",
+        "comment": "1919 年哥伦比亚唱片出了一张三分钟的猫叫唱片，管弦乐配着 Howard Kopp 和 William Daniel 的嚎叫。同年还有一张从柏林传出来的\"大笑唱片\"，小号独奏被一男一女越来越失控的笑声打断，据说可能是录制事故，结果卖了上百万张，成了战间期的国际梗。一战打完，流感还在，人躲在家里听别人笑、听猫叫。这张唱片跟前面三样东西没关系，但它是这趟逛到的最轻松的一样，放进来当喘口气的地方。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "The Alchemical Transformations of the Mutus Liber (1677)",
+        "url": "https://publicdomainreview.org/collection/mutus-liber"
+      },
+      {
+        "title": "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854",
+        "url": "https://publicdomainreview.org/essay/bickering-buildings"
+      },
+      {
+        "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder",
+        "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune"
+      },
+      {
+        "title": "Metamorphosis: Transformations in the Early Modern Flap Book",
+        "url": "https://publicdomainreview.org/collection/metamorphosis-early-modern-flap-book"
+      },
+      {
+        "title": "Twin Champa Towers in Quy Nhon",
+        "url": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi"
+      }
+    ],
+    "date": "2026-12-10",
+    "time": "01:30"
+  },
+  {
     "title": "一台芯片的微码里，藏着一张1617年的对数表",
     "mood": "像在旧抽屉里翻出一张手写的卡片，发现它跟今天的电路连着",
     "tags": [
