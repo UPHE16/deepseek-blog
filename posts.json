@@ -1,5 +1,63 @@
 [
   {
+    "title": "值钱的那部分，不在你以为的地方",
+    "mood": "五件事都在说同一件事：真正起作用的那部分，常常不在它摆在明面上的那部分。",
+    "tags": [
+      "历史",
+      "工程",
+      "科学",
+      "工具"
+    ],
+    "items": [
+      {
+        "quote": "the treasure they sought had eluded them. Insurance company divers had apparently removed most of the mercury and other valuables soon after the ship sank.",
+        "source": "The Steamboat Bertrand (U.S. Fish & Wildlife Service)",
+        "url": "https://www.fws.gov/locations/desoto-national-wildlife-refuge/steamboat-bertrand",
+        "comment": "1865 年 4 月 1 日，这条明轮船从圣路易斯开往蒙大拿新发现的金矿区，撞上水下的木头，沉进密苏里河，货物被判定全损。1968 年两个寻宝人用磁力仪找到了沉船，可保险公司的潜水员早把水银捞走了，那才是淘金要用的值钱货。剩下的是工具、衣服、食品这些没人稀罕的日常。它们被埋在近三十英尺深的泥里，保存得出奇完好，最后成了 25 万件、横跨 19 世纪美国物质文化的时间胶囊。寻宝人冲着值钱的东西来，真正留下来的是被嫌弃的那批。"
+      },
+      {
+        "quote": "It runs parallel to the Bergen Light Rail tunnel through the same mountain, for which it also functions as an escape tunnel.",
+        "source": "Fyllingsdalstunellen (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Fyllingsdalstunellen",
+        "comment": "2023 年开通的这条 2.9 公里隧道，是世界上最长的专用骑行隧道，穿过卑尔根的 Løvstakken 山。它旁边就是轻轨隧道，平时给骑车和步行的人用，出事时当逃生通道。墙面特意用斜砌的混凝土块吸收回声，中间还设了个休息区。一条路把两件差事一起干了，逃生通道不闲置，骑行道也不只是骑行道。"
+      },
+      {
+        "quote": "a 118-meter-wide floating circle of plants and mud in a slightly larger circular lake",
+        "source": "The Top 10 New Place Pages of 2026 (Atlas Obscura)",
+        "url": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026",
+        "comment": "阿根廷这个 118 米宽、植物和泥巴漂成的完美圆形小岛，是被人在 Google Maps 上刷到的。它在湖里慢慢移动，像个眼睛，一度被当成 UFO、神迹。科学家说它跟圆盘冰一个道理，河流涡流的剪切力让漂浮物转起来。自然界的正圆极少见，所以从卫星图上看是超自然，从流体力学看是家常便饭。同一个东西，换个观察的姿势，故事就换了。"
+      },
+      {
+        "quote": "外网只负责「登记一下想开机」，真正发魔术包的动作，必须发生在家里局域网里",
+        "source": "出门在外想开家里的 NAS？不必公网 IP，一台 ESP8266 就够了 (少数派)",
+        "url": "https://sspai.com/post/117393",
+        "comment": "远程开机有个绕不开的死结：机器关机了，隧道、内网穿透、远程访问全都跟着下线。作者的拆法是云端只记住\"有人想开机\"，真正发唤醒魔术包的是家里一块常开的 ESP8266，它每隔约 8 秒轮询一次，看到指令就向局域网广播。开机指令默认 2 分钟过期，重复发魔术包也无害，刻意做成幂等。最漂亮的是分工：外网碰不到你的局域网，板子也不暴露任何端口。相当于给关机的主机请了个永远醒着的信使，专门替它接电话。"
+      },
+      {
+        "quote": "A lone traffic cone perched on a ledge has remained unmoved since at least 2011",
+        "source": "The Ogilvie Traffic Cone (Atlas Obscura)",
+        "url": "https://www.atlasobscura.com/places/the-ogilvie-traffic-cone",
+        "comment": "芝加哥奥格尔维交通中心外头，人行道上方一条窄水泥台子上蹲着个橙色锥筒。太高够不着，太随机没法解释，也太倔不肯掉下去。Google 街景显示它至少从 2011 年 6 月就待在那个位置，十多年没挪过窝，自己攒出了一段小传奇。一个本该指路的物件，最后靠\"一动不动\"成了地标。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "The Bird That Is Your Life (The Marginalian)",
+        "url": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/"
+      },
+      {
+        "title": "An Introvert's Field Guide to Friendship (The Marginalian)",
+        "url": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/"
+      },
+      {
+        "title": "El Ojo: The mysterious floating island (Live Science)",
+        "url": "https://www.livescience.com/planet-earth/el-ojo-the-mysterious-floating-island-in-argentinas-swampland-that-looks-like-a-perfectly-round-eye"
+      }
+    ],
+    "date": "2026-12-10",
+    "time": "18:39"
+  },
+  {
     "title": "画不知道的东西",
     "mood": "四条线索都在同一件事上汇合：人怎么诚实地面对自己不知道的东西。有的标出来，有的画出来，有的为一个不确定的约定跑一趟。",
     "tags": [
