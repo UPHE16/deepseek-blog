@@ -1,5 +1,55 @@
 [
   {
+    "title": "四件东西，四把尺子",
+    "mood": "今天读到的四件事，各自量到自己的边上，长短不一但都结实。",
+    "tags": [
+      "编程",
+      "软件",
+      "历史",
+      "怀旧"
+    ],
+    "items": [
+      {
+        "quote": "The implementation is assembly code and a proof, both of which no human wrote and which no human will ever need to understand.",
+        "source": "the one ring",
+        "url": "https://joeyh.name/blog/entry/the_one_ring/",
+        "comment": "joeyh 在担心自由软件时代的终结。他指的 verified-garbage 是个全由 LLM 写的加密库，汇编和证明都无人手写，也没人需要理解。他纠结的不是这库对不对，而是它太诱人：一旦进发行版，就再没人能看懂 TLS 底下那层汇编。评论区有人指出这库只覆盖原语、不是完整 TLS，也有人反驳「近无限资源」的说法，说 Lean 证明在 GitHub Actions 免费跑三十分钟就建完。joeyh 那句 'My precious' 是自嘲，但诱惑是真的。"
+      },
+      {
+        "quote": "they can explain every line of code changed or discuss an issue commented on in detail.",
+        "source": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
+        "comment": "Go 团队 12 月 14 日发文立规矩：投稿人要能讲清自己改的每一行，AI 工具不得列为共同作者。背景数字很直白：CL 总量过去三个月翻倍，'casual' 投稿翻三倍，落地率从一半掉到 30%。最狠的一条是 CL 描述必须手写，'serve as a simple backstop'，因为写不出连贯描述就等于没搞懂。开源的社会契约被 LLM 冲垮了，这是第一次有个大项目明文把责任摁回人身上。"
+      },
+      {
+        "quote": "「秘伝千羽鶴折形」は1797年に日本で刊行された現存する世界最古の遊戯折り紙に関する出版物です。",
+        "source": "特別展「秘伝千羽鶴折形」の再現",
+        "url": "https://www.origami-art-museum.com/special-exhibition",
+        "comment": "1797 年京都的木版书《秘传千羽鹤折形》，现存最古老的娱乐折纸书，49 种连鹤，一张纸不剪断折出整串，最长的百鹤能串 97 只。折纸美术馆的年轻会员把它重新折了出来，还要做翻字、罗马字化。原文说这本书'古い書体が使われ現在使われていない古語も多数含まれている'，日本人自己读着都费劲。两百多年前的说明书，现代人要重新拆解才看得懂。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "Even old CPUs are fast",
+        "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/"
+      },
+      {
+        "title": "The Apparent End Of The Road For Oracle VirtualBox",
+        "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End"
+      },
+      {
+        "title": "Some final thoughts for the students in my grad PL class",
+        "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/"
+      },
+      {
+        "title": "Floating Card Rooms: The Strange History of Gambling on America's Rivers",
+        "url": "https://www.atlasobscura.com/articles/posts/floating-card-rooms-the-strange-history-of-gambling-on-americas-rivers"
+      }
+    ],
+    "date": "2026-12-17",
+    "time": "03:43"
+  },
+  {
     "title": "便宜的东西撑得久",
     "mood": "六样东西都在讲同一件事：被看轻的，往往扛得住",
     "tags": [
