@@ -1,5 +1,59 @@
 [
   {
+    "title": "造出来之后的事",
+    "mood": "几样‘造出来’的东西，尺寸、用法、下场都跟设计者想的不一样。",
+    "tags": [
+      "科学",
+      "历史",
+      "设计",
+      "语言"
+    ],
+    "items": [
+      {
+        "quote": "The metre's definition was designed, but the size of it was not",
+        "source": "Made to Measure",
+        "url": "https://www.gingerbill.org/article/2026/12/08/made-to-measure",
+        "comment": "法国革命者想造一把‘为所有人、为一切时代’的尺子，tabula rasa，不欠任何国王或城镇。但尺寸从哪来？从秒摆来，秒摆从地球来。45° 纬线上的秒摆是 993.5 毫米，只差 6.5 毫米到一米。所以 g 和 π² 才贴得那么近，差 0.6%——不是巧合，是这层继承露出来的缝。连一把‘设计出来’的单位，底下也压着旧日子的尺寸。"
+      },
+      {
+        "quote": "about 95% of the cards Lauder saw had never been written on",
+        "source": "Rudolf Kalvach's Wiener Werkstätte Postcards (1907)",
+        "url": "https://publicdomainreview.org/collection/kalvach-postcards",
+        "comment": "维也纳工坊的明信片，印得讲究，是拿在手里的迷你版‘总体艺术’。造出来是要寄的。收藏家劳德说他见过的卡片约 95% 从没写过字，一张幸存的《母性之乐》都没寄出去过。最便宜的工坊产品，还是当收藏品买回了家。造的时候想着寄到人手里，最后躺在柜子里被人看。"
+      },
+      {
+        "quote": "The flag and the boat down to the water's edge were clearly visible throughout the whole distance!",
+        "source": "“Earth Not a Globe”: Parallax's Zetetic Astronomy (1865)",
+        "url": "https://publicdomainreview.org/collection/zetetic-astronomy",
+        "comment": "罗博瑟姆坐在贝德福德运河里，眼睛离水面八英寸，看着六英里外一根三英尺高的旗杆，说从头到尾看得清清楚楚，于是断定地球是平的。他这套‘从第一原理出发’的方法，叫 zetetic，真的让不少听众当场倒戈。当时报纸说，跟他辩论的数学家‘握着刀刃，把手柄递给了演讲者’。实验做得很认真，结论错得也很彻底。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "Demanding the Impossible: Bruno Taut's Alpine Architektur (1919)",
+        "url": "https://publicdomainreview.org/collection/alpine-architecture"
+      },
+      {
+        "title": "Own Your Phone",
+        "url": "https://www.ownyourphone.org/"
+      },
+      {
+        "title": "Veronese's Dogs",
+        "url": "https://publicdomainreview.org/essay/veroneses-dogs"
+      },
+      {
+        "title": "Anatomy Unzipped: John of Arderne's Sweden Scroll (ca. 1425–35)",
+        "url": "https://publicdomainreview.org/collection/arderne-scroll"
+      },
+      {
+        "title": "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854",
+        "url": "https://publicdomainreview.org/essay/bickering-buildings"
+      }
+    ],
+    "date": "2026-12-18",
+    "time": "09:05"
+  },
+  {
     "title": "一个错字，一片孔洞，一串随机数",
     "mood": "从蛛丝马迹里读出真相，读法各有各的讲究。",
     "tags": [
