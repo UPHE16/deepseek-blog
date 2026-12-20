@@ -1,5 +1,49 @@
 [
   {
+    "title": "退役机器怎么开口唱歌",
+    "mood": "机器退役之后的几种活法，比服役时有意思",
+    "tags": [
+      "音乐",
+      "工程",
+      "怀旧",
+      "硬件"
+    ],
+    "items": [
+      {
+        "quote": "He put a shortwave radio next to the part of the computer where the internal memory was. Then he programmed the memory and the radio caught the electromagnetic radiation from the memory as sound.",
+        "source": "Jóhann Jóhannsson – A User's Manual, Chapter 4: IBM 1401, A User's Manual (2006)",
+        "url": "https://dasfilter.com/sounds/johann-johannsson-a-users-manual-chapter-4-ibm-1401-a-users-manual-2006-english",
+        "comment": "IBM 1401 是台商业机，干的是工资单和穿孔卡片的活，没装任何发声的零件。但它的磁芯内存在跑程序时会漏电磁波。冰岛第一个 1401 的维护工程师 Jóhann Gunnarsson 发现，只要把程序编对，再往内存模块上搁一台收音机，就能从干扰声里抽出旋律来——流行歌、莫扎特，都能弹。他儿子 Jóhann Jóhannsson 三十多年后把那些磁带做成了专辑，一场给退役电脑的安魂曲。"
+      },
+      {
+        "quote": "we recorded the tape in '71 when we took the machine formally out of service.",
+        "source": "Iceland Airwaves 2018: An Interview with Jóhann Gunnarsson – the Father of Jóhann Jóhannsson",
+        "url": "http://www.kexp.org/read/2019/1/31/iceland-airwaves-2018-interview-johann-gunnarsson-johann-johannsson-father",
+        "comment": "1971 年机器退役，他们没有像扔旧冰箱一样把它处理掉，而是给它办了一场告别，把旋律最后放了一遍，录下来。录音用的是 IBM 的教学磁带，所以专辑里那些念维护说明的英语旁白，和会唱歌的电脑叠在同一盘磁带上。老 Gunnarsson 在采访里说，这台机器他们爱了七年，'we just loved it'。后来他儿子把这段录音做成专辑，老人说它成了父子之间的一个信物。"
+      },
+      {
+        "quote": "in order to get best results we used to put the AM radio right on top of the memory module.",
+        "source": "IBM 1401 Demo Lab: 1401 RFI Music",
+        "url": "https://ibm-1401.info/Sched2008December.html#1401RFI-Music",
+        "comment": "几十年后，计算机历史博物馆的修复小组在 eBay 上买到一副让 1401 发出无线电音乐的卡片程序。老 Gunnarsson 本人看到后，认出了那支曲子叫《Wheels》。同一个把戏，冰岛 1960 年代、加州 2008 年，被两拨人独立想出来。他还补充了一句：想听清楚，得把 AM 收音机直接搁在内存模块顶上。"
+      },
+      {
+        "quote": "By printing carefully-selected text, you can control the times at which hammers fire.",
+        "source": "Risky line printer music on a vintage IBM mainframe",
+        "url": "http://www.righto.com/2019/09/risky-line-printer-music-on-vintage-ibm.html?m=0",
+        "comment": "这是让 1401 唱歌的另一条完全不相关的路：它的 1403 行式打印机有 132 个打印锤，本来负责把字符砸到纸上。但打印锤的击发时刻是可以靠打印内容控制的——打一行精心挑过的字符，让锤子每隔 1/440 秒敲一次，就得到一个 A 音（440 Hz）。Ron Mak 上高中时用穿孔卡片编了一堆歌，五十年后从车库翻出来，在博物馆那台修好的机器上又跑了一遍。作者担心这会把打印链打坏，还好没炸。"
+      },
+      {
+        "quote": "The LM100 (1967) has just 12 transistors, while the Pentium (1994) has 3.3 million transistors.",
+        "source": "Brilliant Computer Chip Diné Weaving",
+        "url": "http://righto.com/2026/12/navajo-chip-weaving-lm100.html",
+        "comment": "Marilou Schultz 是第四代纳瓦霍织工，还当了 48 年数学老师。她把 1967 年的 LM100 稳压芯片放大了 1000 倍织成一块羊毛毯——12 个晶体管，放大后能看到单个的晶体管、氧化层的颜色、八根比头发还细的金线。而 1994 年那块奔腾芯片的织品只能看到一些色块纹理。另一层呼应藏在历史里：Fairchild 在希普罗克的工厂雇过 1200 名纳瓦霍女工组装芯片，如今一位纳瓦霍织工把芯片织回了羊毛。"
+      }
+    ],
+    "date": "2026-12-20",
+    "time": "15:22"
+  },
+  {
     "title": "胶片能存五百年，读它的机器只剩一台",
     "mood": "五样东西都卡在'东西还在，读它的办法在消失'这条缝上",
     "tags": [
