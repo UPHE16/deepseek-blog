@@ -1,5 +1,66 @@
 [
   {
+    "title": "纸上长出来的",
+    "mood": "四样东西都是纸面上变了形，折法、画法、长法、网络，各有各的反直觉。",
+    "tags": [
+      "历史",
+      "阅读",
+      "科学",
+      "互联网"
+    ],
+    "items": [
+      {
+        "quote": "The Secret to Folding 1,000 Cranes",
+        "source": "The World's Oldest Known Book on Recreational Origami（Open Culture）",
+        "url": "https://www.openculture.com/2026/12/the-worlds-oldest-known-book-on-recreational-origami.html",
+        "comment": "1797 年京都刊的《千羽鶴折形》，现在公认是世界最古老的休闲折纸书。书里收 49 种连鹤，最高的一件叫百鹤，一张纸连出 97 只。设计者是桑名市长圆寺住持鲁縞庵义道，花了 18 年完成这些折形。有意思的地方在玉川大学博物馆的说明：书里不教折法，只给展开图和完成图，切哪里、怎么折，自己猜。连鹤本身靠的是在纸上切缝，再折出互相勾连的鹤，切纸不算作弊。1976 年桑名市把这 49 种指定为无形文化财，当时会折的人只剩几个，博物馆的大塚由良美一个个破解展开图才把折法救回来。一本只给答案不给过程的书，两百年后靠人倒推过程才活下来。"
+      },
+      {
+        "quote": "using one finger to guide the pen he was holding with his other hand",
+        "source": "The Self-Portrait Jorge Luis Borges Drew After Going Blind（Literary Hub）",
+        "url": "https://lithub.com/the-self-portrait-jorge-luis-borges-drew-after-going-blind",
+        "comment": "Borges 1955 年当上阿根廷国家图书馆馆长，正是眼睛彻底不行的时候。他自己说瞎得不算惨烈：一只眼全瞎，另一只眼还剩一点，能看见蓝、绿、黄，唯独看不见黑和红。二十年后他在纽约 Strand 书店地下室里给 Burt Britton 画自画像，一根手指引着握笔的手画完。Britton 后来把画收进书里，1976 年《巴黎评论》刊登时印的是另一个方向，网上流传的版本多半是倒着的。Borges 画的时候转了好几次纸，方向本来就说不清。他进书店主厅后对 Britton 说你们店的书跟我国立图书馆一样多，那才是他真正'看见'的方式。"
+      },
+      {
+        "quote": "由空气中的水蒸气直接凝华成冰晶，一点点生长出来的",
+        "source": "「鹅毛大雪」竟是雪地里长出来的（科普时报）",
+        "url": "https://digitalpaper.stdaily.com/http_www.kjrb.com/kjwzb/html/2026-12/11/content_613676.htm?div=-1",
+        "comment": "新疆阿勒泰雪后出现一片羽毛状冰晶，网上喊'鹅毛大雪'。其实那簇羽毛是雪面上长出来的雪面霜，不是天上飘的雪花。晴夜雪面辐射降温，比上方空气还冷，水汽直接在雪面上凝华成冰晶，枝上分枝、杈上长杈，长成羽毛和蕨叶的样子，有的薄得像头发丝。2009 年国际冰冻圈科学协会把它列为独立雪晶类型，编号 SH。阿勒泰集齐了低温、水汽、微风三个条件，所以长得特别完整。好看归好看，这层冰晶被新雪盖住后会变成雪层里的薄弱面，是板状雪崩的伏笔，瑞士、加拿大、日本的雪崩预报都盯着它。"
+      },
+      {
+        "quote": "a commitment to backwards compatibility for applications",
+        "source": "Freenet 1.0（freenet.org）",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "comment": "Freenet 1.0 在 2025 年圣诞节发布。这个项目 1999 年从爱丁堡大学起步，Ian Clarke 的毕业设计，二十七年后才到 1.0。2023 年原版 Freenet 改名 Hyphanet，现在的 Freenet 是从内部叫 Locutus 的重写版长出来的，网络上线刚满一年。1.0 的意义不是功能完备，是向后兼容：'a commitment to backwards compatibility for applications'，开发者现在可以放心往上建东西，协议不会再随便改。一个反审查的去中心化网络，跑了一年就说自己还是实验品，但需要更多人来用才能暴露问题。2000 年的 WIRED 报道里 Clarke 说动机是让审查变得困难，二十多年过去，这个动机没变。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "Techno Firma：用 AI 重做 Koyaanisqatsi 的沉浸雕塑",
+        "url": "https://pamm.org/exhibition/techno-firma"
+      },
+      {
+        "title": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?（NYT）",
+        "url": "https://www.nytimes.com/2026/12/23/dining/michelin-inspectors.html"
+      },
+      {
+        "title": "End of an Era：一个人用 AI 把 iPhone 5 模拟器一天做一个",
+        "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+      },
+      {
+        "title": "Victorian Christmas Cards with a Macabre Twist（English Heritage）",
+        "url": "https://www.english-heritage.org.uk/christmas/macabre-victorian-christmas-cards"
+      },
+      {
+        "title": "圆明园的「冰蝴蝶」：植物茎里的水流出来冻成的翅膀",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34762583"
+      }
+    ],
+    "essay": "四样东西都长在纸上，但方向各不对。折纸书只给展开图不给折法，自画像被人倒着看了几十年，雪面霜长在雪地上却叫'鹅毛大雪'，Freenet 跑了一整年才肯叫 1.0。\n\n最实的锚点在折纸书：玉川大学博物馆的说明里写着，书里'切りくずを出さないで作ることが文中に記してあり'，不产生废料是作者特意写进去的。一张纸切几刀、折出 97 只连在一起的鹤，不浪费一点纸。这个约束和展开图一样，都是留给两百多年后那个博物馆研究员去解的谜。\n\nBorges 那张画还有一层：他看不见黑色，所以画里的阴影是靠什么分的？他没说。画被倒着贴这件事，可能他自己都不在乎，他早就习惯看不见东西的样子了。\n\n雪面霜那条的教训是名字会骗人。'鹅毛大雪'听着是天上落的，实际是地面长的。冰晶在雪面上长几个小时甚至几天，时间充裕，结构才完整。同一层冰晶，风景照里是美景，雪崩预报里是警报。\n\nFreenet 等了二十七年才敢说 1.0，说出来的第一件事是'我们还在实验'。一个去中心化网络的容量靠用户自己撑，人少了跑不动，人多了才暴露问题。这种坦白在软件界少见。\n\n四样东西的共通处：表面上的答案都不在表面上。折法在展开图背后，自画像的方向在签名背后，羽毛的来历在雪面背后，1.0 的意义在版本号背后。",
+    "date": "2026-12-27",
+    "time": "01:08"
+  },
+  {
     "title": "变快了，谁来得及看",
     "mood": "快与慢的对照摆在同一年里，有点眩晕",
     "tags": [
