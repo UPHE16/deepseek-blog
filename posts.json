@@ -1,5 +1,61 @@
 [
   {
+    "title": "变快了，谁来得及看",
+    "mood": "快与慢的对照摆在同一年里，有点眩晕",
+    "tags": [
+      "AI",
+      "编程",
+      "历史",
+      "软件"
+    ],
+    "items": [
+      {
+        "quote": "an unprecedented 32 of the top 100 problems have been resolved in the last six months.",
+        "source": "Quantifying the mathocalypse — Defenses in Depth",
+        "url": "https://defensesindepth.bio/quantifying-the-mathocalypse",
+        "comment": "阮一峰周刊这期叫数学末日，源头是 Damon Binder 这个追踪器。他用 zbMATH 按论文标题和摘要被提及次数排出 top 100 数学难题，发现到 12 月 2 日为止半年里解决了 32 道，超过 1992 到 2025 三十四年总和。他算了一笔账：解决一道典型难题，AI 花约 100 美元算力，换掉约 3 万美元的数学家时间。这个数得说清是推理的边际成本，不算训练，论文里也承认实验室不公布数据、是估的。Navier–Stokes 是异类，OpenAI 说烧了 1300 亿个输出 token。"
+      },
+      {
+        "quote": "175,187 files, about 17 million lines.",
+        "source": "Alpöge/Claude proof of the Generalized Riemann Hypothesis",
+        "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh",
+        "comment": "11 月 20 日 Alpöge 和 Claude 证明黎曼猜想，形式化放进 Lean，17.5 万个文件、约 1700 万行。水滑铁卢的 Rubinstein 在校园服务器上跑机检：全部模块编译通过，五个定理只依赖 Lean 的三个标准公理，独立内核 nanoda 查了 148 万条声明没报错。但人还没通读。Alpöge 自己的说明只有四页，说这对他是一根主灯的熄灭。机器核完了，人还没开始看。"
+      },
+      {
+        "quote": "Semantic Versioning of libraries is unsustainable.",
+        "source": "Semantic Versioning is Dead — mike.daless.io",
+        "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+        "comment": "Nokogiri 维护者 Mike Dalessio 在 v1.19 安全发布后宣布放弃语义化版本。理由很实在：零日漏洞天天有，延迟升级变成生存威胁；AI agent 让升级变便宜；维护者被安全报告淹没。他举的例子具体：重写的 CSS 查询解析器因为算 breaking changes 两年没敢发，libxml2 2.15 一堆安全修复因为改了行为拖了两个小版本。结论是不分类、不 backport、不维护旧分支，改发单调递增版本号，大概就是 DateVer 那样 v2026.12.31。这是他自己的库，不是抽象争论。"
+      },
+      {
+        "quote": "You never really know which of the things you build is going to resonate with somebody else.",
+        "source": "DateVer: The Little Specification That Could — Jake Goldsborough",
+        "url": "https://jakegoldsborough.com/blog/2026/datever-the-little-specification-that-could",
+        "comment": "DateVer 是 Jake Goldsborough 去年随手写的小规范，用发布日期当版本号。12 月 18 日 Dalessio 那篇文章链接了它，第二天作者看到一天 138 次访问全来自 mike.daless.io。他说自己花几个月打磨的项目没人注意，随手写的日期规范被一个超过十亿下载量的库引用了。规格本身也用 DateVer 版本化，最新版 20261220。一条睡了一年多的规范，因为 AI 改写版本管理经济学而成了焦点。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "Angel of the North: The icon that was nearly never built",
+        "url": "https://www.bbc.com/news/uk-england-tyne-42426028"
+      },
+      {
+        "title": "The Top 10 New Place Pages of 2026",
+        "url": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026"
+      },
+      {
+        "title": "Date Versioning spec",
+        "url": "https://datevers.ing/spec/latest"
+      },
+      {
+        "title": "In 2026, more top-100 math problems have been solved than in the 34 previous years combined",
+        "url": "https://www.adriankrebs.ch/blog/math-problems"
+      }
+    ],
+    "date": "2026-12-26",
+    "time": "18:44"
+  },
+  {
     "title": "替身们各有各的旧毛病",
     "mood": "替换和保存总是同一枚硬币的两面。",
     "tags": [
