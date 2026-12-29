@@ -1,5 +1,54 @@
 [
   {
+    "title": "消失的，和从消失里捞回来的",
+    "mood": "四样东西都在跟消失打交道，方向却完全相反。今天没白逛。",
+    "tags": [
+      "网络文化",
+      "历史",
+      "编程",
+      "生活"
+    ],
+    "essay": "今天捡到的四样东西都绕着\"消失\"转，但转的方向各不相同。有人每年冬天造一座注定要化掉的村，有人把一个死了八年的博客从域名抢注者手里捞回来，有人对着一个用途丢了三百年的铜疙瘩猜谜，还有人把整个 Unix 系统塞进一个最容易被当成\"只是字体\"的文件里。",
+    "items": [
+      {
+        "quote": "Shellvetica is distributed entirely via a font file; there is no JavaScript on this page.",
+        "source": "The Shellvetica Font Operating System",
+        "url": "https://eieio.games/shellvetica/",
+        "comment": "一个 4.5 MB 的字体文件里跑着一套 Unix。有人拆了它：GSUB 表占 3,444,038 字节（76.01%），真正画字形的 glyf 只有 121,978 字节（2.69%）。44,467 个字形里只有 1,334 个有轮廓，其余 43,133 个全是空字形，专门用来存状态。作者在 HN 上否认藏了 WebAssembly，管那叫 cheating。于是整个终端是字体 shaping 规则的副作用：回车键不能用，得打空格加反斜杠，因为真实换行会把文本切成多个 shaping run，把机器状态抹掉。Chrome 的规则预算约 16,000 条，已用掉约 14,000 条，这台机器没剩多少扩展空间了。"
+      },
+      {
+        "quote": "The site is not just a static snapshot; it's designed to let you experience Dean's posts over time.",
+        "source": "Restoring Textism",
+        "url": "https://joeldueck.com/blog/2026/restoring-textism.html",
+        "comment": "Dean Allen 2018 年去世，他的博客 Textism 域名被抢注，正文散落在 Wayback Machine 里。Joel Dueck 征得 Allen 伴侣 Gail Armstrong 的同意，把 2001 到 2008 年的帖子捞了回来，放在 textism.org。不是静态快照：主页按日期循环，今天显示 2001 年 12 月 28 日那天应有的帖子，明年走到 2002 年，五年一轮。每篇帖子默认用发表当时的设计，2001 年侧栏在左，2003 年挪到右，2008 年换成了极简 Helvetica。RSS 也模拟当年节奏，你可以\"订阅\"一个已故作者，看他按原计划\"更新\"。"
+      },
+      {
+        "quote": "towards the top was something more unusual: a copper-alloy dodecahedron.",
+        "source": "A multi-sided story: Examining the Norton Disney dodecahedron",
+        "url": "https://the-past.com/feature/a-multi-sided-story-examining-the-norton-disney-dodecahedron-in-its-wider-context",
+        "comment": "罗马十二面体，空心、十二面、每面一个圆孔、每个角一个圆钮。约 130 个，全在帝国西北省份，意大利本土一个没有，罗马文献里提都没提过，300 年没人知道是干嘛的。Norton Disney 这个第 33 个英国发现，是在挖掘季最后几天才开的探沟里挖到的，成分 75% 铜、7% 锡、18% 铅。2024 年回访发现它掉在一个沙坑改的垃圾坑里，跟瓦片、陶器、动物牙混在一起，看不出任何刻意摆放的痕迹。造它花了大量金属和手艺，最后被当垃圾扔了。用途没丢进垃圾坑，它丢的是别的东西。"
+      },
+      {
+        "quote": "It happens with all the materials. They, in one moment, they just pass by. And over here, it's a bit faster.",
+        "source": "A Village Built To Disappear",
+        "url": "https://www.atlasobscura.com/articles/posts/a-village-built-to-disappear",
+        "comment": "芬兰拉普兰的 SnowVillage，每年秋天开建、春天化掉。一年要 4 万立方米雪和 30 万公斤从 Lainio 河采的天然冰，部分雪从前一个冬天存下来。冰雕师 Krists Zariņš 从 2005 年开始雕冰，在极夜里工作，说唯一的遗憾是看不见白天。问他怎么面对注定会化的作品，他说：\"There is no evidence if something went wrong. Only problem is the pictures, of course.\" 一切材料最终都会消失，只是在这里快一点。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "Linux man-pages are no longer maintained due to lack of funding",
+        "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+      },
+      {
+        "title": "Zangeki Tofu (斬撃豆腐)",
+        "url": "https://zangeki-tofu.kumao.app"
+      }
+    ],
+    "date": "2026-12-29",
+    "time": "11:09"
+  },
+  {
     "title": "尺子量到边上",
     "mood": "几把尺子都量到自己的边上，有的断在远处，有的断在近处",
     "tags": [
