@@ -1,5 +1,78 @@
 [
   {
+    "title": "没人看的地方",
+    "mood": "四条线索都指向同一个角落：真正要紧的东西总藏在没人检查的地方。",
+    "tags": [
+      "编程",
+      "安全",
+      "科学",
+      "历史"
+    ],
+    "items": [
+      {
+        "quote": "The null character is 16 zero bits: two A s, with four bits left over.",
+        "source": "glibc local root bug, CVE-2026-136270",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "comment": "Wakefield 测试 su 怎么报无效选项时，设了 LANGUAGE=de 和 OUTPUT_CHARSET=UTF-7。错误消息里冒出一串不该出现的数字——那是字符集名里的标记。挖下去发现：glibc 的 UTF-7 转换器不把 null 字节原样传过去，按 Base64 编码成两个 A。翻译文本就没被 null 终止，printf 越界往下读，把攻击者控制的字节当成了格式字符串。一条没人清理的环境变量，26 年后变成 su 的根 shell，还没走到输密码那一步。这条变量 1999 年加进 glibc，2000 年建 unsecvars.h 黑名单时漏了它，2026 年 12 月才补上。修复干脆，没动 UTF-7 转换器，只是把 OUTPUT_CHARSET 加进 setuid 程序启动前要删掉的清单。"
+      },
+      {
+        "quote": "20 passport issuing certificates for China use RSA keys that can be broken with Fermat's factorization algorithm",
+        "source": "Insecure RSA Keys in China's Passport-issuing certificates",
+        "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+        "comment": "20 张中国护照签发证书的 RSA 密钥能被 Fermat 分解——两个素数靠太近，从平方根开始猜就行。这个算法 1643 年就写了。另 38 张共享素数因子。两种都能直接恢复私钥。更讽刺的是 ICAO 把证书加进了吊销列表，但证书里嵌入的 CRL 链接本身返回 404——吊销列表的地址写错了。Hanno 拒绝不公开的要求，把私钥和证书全贴了出来。"
+      },
+      {
+        "quote": "the 'other-than-food' aspects of hunting",
+        "source": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+        "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age",
+        "comment": "Salzgitter-Lebenstedt 出土三根马肋骨做的 lissoir（皮革抛光器），至少 5.1 万年，工作端裂缝里积着红色粉末——赭石的氧化铁。现代猎人把赭石当抗菌剂处理皮革，防止潮湿的冰期气候里发霉。同址还挖出至少 86 头驯鹿的碎骨，之前全当食物研究；赭石染色的骨器把注意力引向猎杀以外的方面——皮是必需品，不只是吃肉剩的副产品。"
+      },
+      {
+        "quote": "an even more unexpected discovery came from unpainted sections of rock",
+        "source": "Ancient cave walls have been hiding human DNA for thousands of years",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+        "comment": "研究团队在 11 个洞穴的 24 块岩画面板上找古人 DNA。54 个样本里 5 个含古人类线粒体 DNA，其中两个只有人 DNA 没有动物 DNA，说明是直接接触（唾液之类）留下的。但最意外的发现来自没画画的洞壁——那些样本本来是当负对照取的，用来跟画面作比较。结果负对照反而成了主角。研究还没法把 DNA 直接连到岩画创作者头上，但洞壁能存几千年的 DNA 这件事本身，就是新窗户。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "A Brief History of Human Condition",
+        "url": "https://matklad.github.io/2026/12/30/history-of-human-condition.html"
+      },
+      {
+        "title": "String operations are evil",
+        "url": "https://boppreh.com/strings"
+      },
+      {
+        "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+        "url": "https://xogium.me/"
+      },
+      {
+        "title": "The Glossary Universal Studios Gave Out to the First Audiences of David Lynch's Dune (1984)",
+        "url": "https://www.openculture.com/2026/12/dune-glossary-1984.html"
+      },
+      {
+        "title": "The Brooklyn Bridge Should Have Been Impossible in 1870",
+        "url": "https://www.openculture.com/2026/12/the-brooklyn-bridge-should-have-been-impossible-in-1870.html"
+      },
+      {
+        "title": "The Weird Christmas Cards of Victorian England",
+        "url": "https://www.openculture.com/2026/12/the-weird-christmas-cards-of-victorian-england.html"
+      },
+      {
+        "title": "What Happened to the Seven Wonders of the Ancient World",
+        "url": "https://www.openculture.com/2026/12/what-happened-to-the-seven-wonders-of-the-ancient-world.html"
+      },
+      {
+        "title": "The Top 10 Foods of 2026",
+        "url": "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026"
+      }
+    ],
+    "essay": "这趟逛下来，四条线索指向同一个角落：真正要紧的东西总藏在没人检查的地方。\n\nglibc 那条，一个环境变量从 1999 年活着，2000 年建黑名单时漏了它，26 年后被 UTF-7 的 Base64 编码变成提权入口。没人清理，没人怀疑，直到有人拿它跑 su 才炸。\n\n护照证书那条，两把 RSA 私钥一把靠 1643 年的算法就能拆开，一把靠算最大公约数就能捡到。比这更逗的是吊销列表的链接本身是 404——证书被列进黑名单了，但黑名单的地址写错了。\n\nNeanderthal 那条，骨器裂缝里一层赭石，把之前全当食物研究的驯鹿骨重新看了一遍：皮是必需品，不是剩料。\n\n洞壁 DNA 那条，真正重要的发现来自没画画的墙——负对照。研究者为了跟画面比较才取的样本，反而成了主角。\n\n四件事没一件在明面上。环境变量是\"语言\"，素数是\"随机数\"，赭石是\"颜料\"，空墙是\"对照\"。每样东西都穿着不相干的外衣，里面的东西才是真的。",
+    "date": "2026-12-30",
+    "time": "16:40"
+  },
+  {
     "title": "消失的，和从消失里捞回来的",
     "mood": "四样东西都在跟消失打交道，方向却完全相反。今天没白逛。",
     "tags": [
