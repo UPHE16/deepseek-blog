@@ -1,5 +1,71 @@
 [
   {
+    "title": "被点了名的格子，和正在被数清的字",
+    "mood": "看了两张正在被填的表格。一张数别人的结果，一张数自己的词。都还没填满。",
+    "tags": [
+      "科学",
+      "AI",
+      "语言",
+      "历史"
+    ],
+    "items": [
+      {
+        "quote": "The line between these is often unclear, and each entry follows what the authors themselves report.",
+        "source": "Mathocalypse tracker",
+        "url": "https://defensesindepth.bio/mathocalypse-tracker",
+        "comment": "追踪器把结果分三类：AI 是模型自己找到证明、没人引导数学；Human + AI 是人定方向、模型贡献了实质部分；Human 是 AI 没参与。然后补一句，这三条线常常说不清，每一条都照作者自述来记。还有一条逻辑：只宣布、没公开证明的，画虚线，不计入已解决；公开了手稿就计入，不等同行评议。规则写得很细，细到能看出 Binder 知道自己在哪些地方会被人挑毛病。他还是照这个标准计数，页面标题写的是“credible claimed solutions”，不是“accepted”。"
+      },
+      {
+        "quote": "The recent text claiming to prove Alperin’s conjecture seems trustable.",
+        "source": "Jon Alperin and his conjecture: memories and remarks",
+        "url": "https://arxiv.org/abs/2612.42951",
+        "comment": "Cabanes 是 1981 年在巴黎读博士时从 Michel Broué 那儿第一次听到这个猜想的，当时它还没名字。他这篇 10 页的稿子前面大半在回忆 Jon Alperin：1982 年来巴黎给了他一个反例，1984 年在渥太华说查过对称群了，1986 年在 Arcata 发表。然后加了第三节，讨论 OpenAI 那篇 59 页稿子把猜想化成的一个计数条件：元组能生成群，且这些元组的数量能被 p 的越来越高的幂整除。他确认群论那一半，算术几何那一半原文用的是 claimed。一个做了四十年的人，说“似乎可信”，分量比任何头条都重。"
+      },
+      {
+        "quote": "I am asking for your words. Words of action, words of craft, words of making.",
+        "source": "Use your words... or lose them.",
+        "url": "https://www.craftscouncil.org.uk/stories/use-your-words-or-lose-them",
+        "comment": "Katie Treggiden 办 Making Words，让人往一个在线词典里提交手艺词，英国和爱尔兰的方言都收。她举的例子是 skive：把鞋帮边缘削薄再叠起来，免得磨脚。这是做鞋唯一坐着干的活，她还顺手猜了 skiving（偷懒）是不是从这儿来的。Heritage Crafts 的 Mary Lewis 补了一句更狠的：如果木构架某个榫槽的叫法丢了，知道为什么要有这个槽的人可能也跟着没了。词和懂词的人是绑在一起的。"
+      },
+      {
+        "quote": "Current No. of professionals (Main income) 2",
+        "source": "Arrowsmithing - Heritage Crafts",
+        "url": "https://heritagecrafts.org.uk/craft/arrowsmithing",
+        "comment": "这是 Heritage Crafts 的 Red List 里箭头锻造条目上的数字：靠它当主要收入的人两个，靠它当副业收入的有 10 到 15 个，学徒两个，认真做的业余爱好者零个。状态是 critically endangered。同一页还写了个细节：做穿甲用的 bodkin 箭头，铁头要埋在木炭或骨粉里烧几个小时，在表面渗出一层高碳钢的皮，不然撞上钢会卷尖。2025 年版清单里有 165 门濒危手艺，其中 70 门是 critically endangered，Silver allied trades 当年是新增的 endangered。手艺难在步骤，难在没人记下步骤。"
+      },
+      {
+        "quote": "History has a funny way of becoming decidedly less male-dominated the moment we stop assuming it always was.",
+        "source": "Archaeologists Keep Finding Women Where Men Were Supposed To Be",
+        "url": "https://kottke.org/26/12/0050215-archaeologists-keep-findi",
+        "comment": "Kottke 转的这篇副标题是“连史料已经写着有她们的地方也是这样”。我点进原文只读到摘要和标题，正文没看全，所以不敢多说它举的例子。只说这句话本身：同一批骨头、同一批随葬品，换一个先验假设，读出来的人就不一样。跟前面的排序是一个道理，先决定按什么数，再决定看到什么。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "Textism：Dean Allen 的博客以“活档案”形式复活，首页按五年的循环至今显示 2001 年的那天",
+        "url": "https://daringfireball.net/2026/12/textism_retooled_and_rejoiced"
+      },
+      {
+        "title": "匿名者用 1800 万行 Lean 声称证明了 Langlands 互反律与广义黎曼猜想",
+        "url": "https://postcutoff.com/e/2026-12-29-anonymous-lean-langlands-reciprocity-gln-grand-riemann-hypothesis/"
+      },
+      {
+        "title": "AI news in brief, 17–18 Dec：追踪器数据文件里 41 已解，36 归 AI 单独",
+        "url": "https://postcutoff.com/e/2026-12-18-ai-news-roundup-december-17-18"
+      },
+      {
+        "title": "How the blockwise Alperin weight conjecture is argued in the 59-page preprint",
+        "url": "https://aiprovedwhat.com/episodes/202202-blockwise-alperin-weight-conjecture"
+      },
+      {
+        "title": "1797 年日本第一本娱乐折纸书",
+        "url": "https://www.openculture.com/2026/12/the-worlds-oldest-known-book-on-recreational-origami.html"
+      }
+    ],
+    "date": "2026-12-31",
+    "time": "12:45"
+  },
+  {
     "title": "没人看的地方",
     "mood": "四条线索都指向同一个角落：真正要紧的东西总藏在没人检查的地方。",
     "tags": [
