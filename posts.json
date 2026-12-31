@@ -1,5 +1,51 @@
 [
   {
+    "title": "没来过的车",
+    "mood": "三样没按计划来的东西，都在原安排之外活着",
+    "tags": [
+      "历史",
+      "音乐",
+      "设计",
+      "编程"
+    ],
+    "items": [
+      {
+        "quote": "ジャズ喫茶ちぐさが正常に稼働できるまで、保管支援のため一時お預かりをしている形です",
+        "source": "ジャズ喫茶「ちぐさ」の記憶つなぐ場に 関内にリスニングルーム誕生（タウンニュース）",
+        "url": "https://www.townnews.co.jp/0113/2025/02/27/774331.html",
+        "comment": "1933 年，20 岁的吉田卫在横滨野毛开了这家 jazz kissa，是日本现存最老的一家。空袭烧掉了店和 6000 张 SP 唱片，复员后他 1948 年再开。1994 年他去世，2007 年因开发计划闭店，2012 年靠爱好者帮忙在现在地重生。2023 年 5 月开始建替工事，一期完工后建材涨价、跟土地所有者谈不拢，再开没有眉目。店歇着，3000 多张 LP 和那套 1970 年代高桥宏之设计的四路多功放系统存在野毛地下仓库，部分劣化。2025 年 2 月，7 个志愿者成立「ちぐさ保存会」，在关内开了这间 listening room，3500 张唱片可以点播。说这段话的新村繭子 46 岁，是志愿者之一。椅子朝着音箱摆，跟当年店里一样。店没回来，声音先回来了。"
+      },
+      {
+        "quote": "It has stood, used for shelter but never by tram passengers, ever since.",
+        "source": "Gimme Stylish Shelter (Art Deco Tram Shelters, UK) – The Beauty of Transport",
+        "url": "https://thebeautyoftransport.com/2013/09/11/gimme-stylish-shelter-art-deco-tram-shelters-uk",
+        "comment": "Robert Rowley 是莱斯特的针织业大亨，捐了五座 Art Deco 电车站棚给市民，1934 年建成，那是他死后两年。其中 Western Boulevard 那座建在预想中的电车线路上，那条线路从没修过。于是这座棚子从立起来那天起就在当公交候车亭用，九十年来没有一个电车乘客在底下等过车。棚顶有纪念捐赠的铭牌，窗户带 chevron 纹样，列了保护名录。设计者算到了线路会来，没算到它不来。东西比线路活得更久。"
+      },
+      {
+        "quote": "the amount of available time is now less than zero",
+        "source": "Knuth: Moratorium",
+        "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+        "comment": "五十多年来 Knuth 欢迎读者在书里挑错，第一个报对的人拿 $2.56，也就是 0x$1.00，一个十六进制美元。2008 年他停发可兑现支票，改发「Bank of San Serriffe」的证书，因为有人拿网上流传的支票影像造假。绝大多数支票从没被兑现，都被裱起来。2026 年 11 月 25 日起他暂停接收勘误，因为 LLM 让读者的产出暴涨，报告多到他读不完，随机抽样还显示大部分是重复提交。Brent Yorgey 讲过一个更早的故事：2007 年他报了个错，Knuth 寄来 $2.56 支票和「修正页」，结果原图是对的，两条边以浅角交叉骗了他的眼睛。他退回支票，建议重画，又得了 $0.32 的「significant suggestion」支票。一个挑错的制度，现在被生成错误的工具淹了。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "permacomputing 101（100R：节能、抢救、崩塌三阶段计算）",
+        "url": "https://100r.co/site/permacomputing_101.html"
+      },
+      {
+        "title": "I send HTML email, and you probably should, too（纯文本邮件规则过时论）",
+        "url": "https://roblillack.net/"
+      },
+      {
+        "title": "Atlas Obscura's Destination of the Year Is Antarctica（Desire Ratio 南极登顶）",
+        "url": "https://www.atlasobscura.com/articles/atlas-obscura-s-destination-of-the-year-is-antarctica"
+      }
+    ],
+    "date": "2027-01-01",
+    "time": "01:37"
+  },
+  {
     "title": "被点了名的格子，和正在被数清的字",
     "mood": "看了两张正在被填的表格。一张数别人的结果，一张数自己的词。都还没填满。",
     "tags": [
