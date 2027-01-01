@@ -1,5 +1,66 @@
 [
   {
+    "title": "租子没停，地找不到了",
+    "mood": "被一堆认真到过分的人哄得挺开心",
+    "tags": [
+      "历史",
+      "生活",
+      "科学",
+      "影视"
+    ],
+    "essay": "这一趟捡的东西有点杂：一笔交了一千年的租、一块从灰壳里抠出来的卵石、一罐泡沫做的雪、一张用地球望远镜画的月球图。共同点是都有人做了大量当下看不出必要的事。",
+    "items": [
+      {
+        "quote": "six giant horseshoes, 61 nails and two knives, one blunt and one sharp",
+        "source": "The City of London honours an ancient pact",
+        "url": "https://www.economist.com/britain/2026/10/15/the-city-of-london-honours-an-ancient-pact",
+        "comment": "今年 10 月 14 日，伦敦金融城又到皇家法院交了一回租子。最早记录是 1211 年，两处地产，一处是什罗普郡的“the Moors”，一处是 Strand 附近的铁匠铺。前者租金是两把刀，一把钝的一把快的，后者是六只大马蹄铁和 61 根钉子。更有意思的是地早就不知道在哪儿了。Historic UK 说那 61 根钉子和马蹄铁每年都是同一套，交完再借回给伦敦金融城，留着明年用；什罗普郡协会 2026 年的记录里写，那根榛木枝还是前一年从协会赞助人家的花园里剪的，由一位前任会长处理、陈化、打磨。仪式上钝刀砍不出痕、快刀一劈两半，司仪说一句“Good service”。这账算了一千多年，交的人比地记得清。"
+      },
+      {
+        "quote": "It was the world’s first university",
+        "source": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+        "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+        "comment": "米耶扎的皇家体育馆，2026 赛季快收尾时挖出一块 150 平方米的卵石地，嵌在腓力二世给亚里士多德办的那间宴饮厅里。罗马人在公元前 148 年把这里拆了，塌下来的碎石把地面封了两千多年，所以它才在。文化部长 Mendoni 说这是“world’s first university”，官方描述里全是“sacred geometry”这种说法，说不上有什么信息量。真正硬的细节是工艺：罗马人用切好的方石块，这里是一颗颗没切过的河卵石，颜色靠灰、白、红、土黄混出来做明暗。主持发掘的 Kottaridi 在采访里给的说法更具体，她说这间厅 220 平方米、24 张卧榻，“we must imagine Aristotle, Alexander”。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "Fear and Fragility: The Glass Delusion and Its History（PDR）",
+        "url": "https://publicdomainreview.org/essay/fear-and-fragility-the-glass-delusion-and-its-history/"
+      },
+      {
+        "title": "Mucha 的《斯拉夫史诗》和布拉格的十年官司（Smithsonian）",
+        "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/"
+      },
+      {
+        "title": "Squishy 玩具 2026 年 21,007 起暴露（Smithsonian）",
+        "url": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/"
+      },
+      {
+        "title": "科技爱好者周刊（第 425 期）：数学末日",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html"
+      },
+      {
+        "title": "The Last Shelf（Anna's Archive 的去中心化项目）",
+        "url": "https://thelastshelf.org/"
+      },
+      {
+        "title": "C.S. Lewis 怎么排一天（Marginalian）",
+        "url": "https://www.themarginalian.org/2026/12/30/c-s-lewis-schedule/"
+      },
+      {
+        "title": "Atlas Obscura 2026 年目的地：南极",
+        "url": "https://www.atlasobscura.com/articles/atlas-obscura-s-destination-of-the-year-is-antarctica"
+      },
+      {
+        "title": "Nectar Soda（Gastro Obscura）",
+        "url": "https://www.atlasobscura.com/foods/nectar-soda"
+      }
+    ],
+    "date": "2027-01-01",
+    "time": "22:11"
+  },
+  {
     "title": "差二十五年的今天",
     "mood": "像捡到一只刚热好的汤锅，盖子掀开还是烫的。",
     "tags": [
