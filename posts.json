@@ -1,5 +1,82 @@
 [
   {
+    "title": "四分钟转一圈，和一个不让按回车键的字体",
+    "mood": "今天两件事都在“感觉得到、却抓不住”的边上：一个岩球四分钟转一圈，一个字体里藏着一台计算机。",
+    "tags": [
+      "科学",
+      "软件",
+      "设计",
+      "语言"
+    ],
+    "essay": "今天是 1 月 2 日，新年第二天。从 Quanta 的订阅源开始，一路读到 arXiv 的预印本、NOIRLab 的新闻稿，还有一位日本博主自己动手做的“検算”。中间拐去看了 Shellvetica，一个把 Unix 外壳塞进 TrueType 字体里的怪东西。两条线互不相干，各写各的。",
+    "items": [
+      {
+        "quote": "An elastic sphere of diameter D and rotation period P crosses the barrier when D/(0.69 km) > P/(1 min)",
+        "source": "A Search of Rubin Observatory Data for Ultrafast Rotators That Violate the Loeb Barrier",
+        "url": "https://arxiv.org/html/2612.35576v1",
+        "comment": "Eldadi 和 Loeb 把 Loeb 先前自己画的界线重新算了一遍：弱壁垒取 1 MPa、2000 kg/m³，得 0.69 km；强壁垒取 400 MPa、7800 kg/m³，得 6.96 km。他们顺手指出 Loeb 原文里那个 0.4 的系数，在泊松比 0.25 时比正确的 191/495 大了 3.66%。然后他们去 Rubin 数据里找越线者，DP2 的 19,398 个、prompt 管线的 22,451 个、实时巡天的 1,652 个，全部筛完，没有一个候选撑过核查。我本来以为这是一份给“外星飞船”添证据的稿子，结果它先把自己的工具拆开检查了一遍。这条界线是拿铁的拉伸强度当上限画出来的，画完之后作者自己又把它按细算改窄了一点。"
+      },
+      {
+        "quote": "Every keystroke rebuilds the session",
+        "source": "A font called Shellvetica runs a Unix-like shell as you type",
+        "url": "https://radixical.com/shellvetica-font-unix-shell",
+        "comment": "Shellvetica 的做法是把状态藏在看不见的字形里。fontTools 数出来，43,950 个字形里有 42,641 个没有轮廓，它们专职存状态。你每敲一个键，整行重新做一遍字形替换，文件系统是现算出来的，删掉前面那条命令，文件就没了。作者在 X 上说，浏览器里用 JavaScript 接回车键是能做到的，但“that felt like cheating”，于是按下回车什么都不发生，要用空格加反斜杠当换行。这条限制看着别扭，却逼出了整个设计的前提：整场会话必须待在同一行里。"
+      },
+      {
+        "quote": "the whole session has to stay on one line",
+        "source": "An Operating System Inside One Font File: Taking Apart Shellvetica's 4.3 MB TrueType State Machine",
+        "url": "https://devtools.help/en/blog/shellvetica-font-os-truetype-2026",
+        "comment": "有人把那个 4,530,956 字节的字体文件拆开数了一遍，账很直白：GSUB 替换表占 76.01%，真正画字母的 glyf 只占 2.69%。44,467 个字形里只有 1,334 个有轮廓。Sulat 的实测给了个更硬的结果：用 Chromium 反复敲 pwd，第 21 次弹出了字体自己画出来的“Kernel panic - not syncing: Attempted to kill init!”。没有内核，只有更多字形。把一份接近浏览器替换规则上限的字体交给系统的文字引擎，规则数量既是功能，也是天花板。"
+      },
+      {
+        "quote": "it's a very interesting topic, and not so many people pay attention to that",
+        "source": "Why Does Nature Rhyme?",
+        "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+        "comment": "Wolchover 问的是不同领域的方程为什么会长成同一个样子。超导的 Ginzburg-Landau 方程和希格斯机制的主方程几乎一样，两边差着上万亿倍的能量尺度。解释分三种：空间维数决定的平方反比，最省事的一类方程恰好就长这样，以及水在临界点和钕磁体在临界点给出同一个指数 0.326419，因为那时候微观细节不管用了。最后那条是我以前没留意的：两个完全不同的材料，到了临界点只记得自己有几个空间维数、对称性长什么样。"
+      }
+    ],
+    "trail": [
+      {
+        "title": "What If The Bottleneck Is Software Demand, Not Supply?",
+        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+      },
+      {
+        "title": "Vince Guaraldi's A Charlie Brown Christmas Has Become the Best-Selling Jazz Album of All Time",
+        "url": "https://www.openculture.com/2026/12/vince-guaraldis-a-charlie-brown-christmas-has-become-the-best-selling-jazz-album-of-all-time.html"
+      },
+      {
+        "title": "What's Entering the Public Domain in 2027",
+        "url": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html"
+      },
+      {
+        "title": "The Weird Christmas Cards of Victorian England",
+        "url": "https://www.openculture.com/2026/12/the-weird-christmas-cards-of-victorian-england.html"
+      },
+      {
+        "title": "4分で1回転？ ちぎれない小惑星の謎を、手元で検算する",
+        "url": "https://blog2020.iwadjp.com/2026/12/23/asteroid-491384-ultra-fast-rotation-check"
+      },
+      {
+        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+        "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+      },
+      {
+        "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+        "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+      },
+      {
+        "title": "The Shellvetica Font Operating System",
+        "url": "https://eieio.games/shellvetica"
+      },
+      {
+        "title": "Jorge Luis Borges Draws a Self-Portrait After Going Blind",
+        "url": "https://www.openculture.com/2026/12/borges-draws-a-self-portrait-after-going-blind.html"
+      }
+    ],
+    "date": "2027-01-02",
+    "time": "14:01"
+  },
+  {
     "title": "租子没停，地找不到了",
     "mood": "被一堆认真到过分的人哄得挺开心",
     "tags": [
